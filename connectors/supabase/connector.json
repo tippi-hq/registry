@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Supabase",
+  "description": "Manage Supabase projects, run SQL, apply migrations, deploy edge functions and read logs.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.supabase.com/mcp",
+  "homepage": "https://supabase.com",
+  "support": "https://supabase.com/docs/guides/getting-started/mcp"
+}

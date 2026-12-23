@@ -1,0 +1,8 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Memrise",
+  "description": "Build Memrise word lists, look up words, review your words and check your progress.",
+  "category": "education-and-lms",
+  "url": "https://app.memrise.com/api/mcp",
+  "homepage": "https://www.memrise.com"
+}

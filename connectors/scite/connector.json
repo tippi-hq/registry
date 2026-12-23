@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Scite",
+  "description": "Search scientific papers and see how other research has cited them.",
+  "category": "education-and-lms",
+  "url": "https://api.scite.ai/mcp",
+  "homepage": "https://scite.ai",
+  "support": "https://scite.ai/mcp"
+}

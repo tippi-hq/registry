@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Fiverr",
+  "description": "Find freelancers on Fiverr and review their gigs, profiles and ratings.",
+  "category": "hr-and-recruiting",
+  "url": "https://mcp.fiverr.com/mcp",
+  "homepage": "https://www.fiverr.com",
+  "support": "https://www.fiverr.com/mcp"
+}

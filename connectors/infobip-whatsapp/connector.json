@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Infobip WhatsApp",
+  "description": "Send WhatsApp messages through your Infobip account.",
+  "category": "collaboration-and-communication",
+  "url": "https://mcp.infobip.com/whatsapp",
+  "homepage": "https://www.infobip.com",
+  "support": "https://www.infobip.com/docs/mcp"
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "WooCommerce",
+  "description": "Manage products, orders and customers in your WooCommerce store.",
+  "category": "e-commerce",
+  "package": "npm:@automattic/mcp-wordpress-remote@0.5.6",
+  "env": {
+    "WP_API_URL": "{inputs.storeUrl}/wp-json/mcp/mcp-adapter-default-server",
+    "WP_API_USERNAME": "{inputs.username}",
+    "WP_API_PASSWORD": "{inputs.appPassword}"
+  },
+  "inputs": [
+    {
+      "id": "storeUrl",
+      "label": "Store URL (e.g. https://yourstore.com)",
+      "helpUrl": "https://developer.woocommerce.com/docs/features/mcp/mcp-adapter-setup/",
+      "secret": false
+    },
+    {
+      "id": "username",
+      "label": "WordPress username",
+      "secret": false
+    },
+    {
+      "id": "appPassword",
+      "label": "WordPress Application Password",
+      "helpUrl": "https://developer.woocommerce.com/docs/features/mcp/mcp-adapter-setup/"
+    }
+  ],
+  "homepage": "https://woocommerce.com",
+  "support": "https://developer.woocommerce.com/docs/features/mcp/mcp-adapter-setup/"
+}

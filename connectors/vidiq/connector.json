@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "vidIQ",
+  "description": "Research YouTube keywords, channels and video ideas with vidIQ.",
+  "category": "social-media",
+  "url": "https://mcp.vidiq.com/mcp",
+  "homepage": "https://vidiq.com",
+  "support": "https://vidiq.com/mcp"
+}

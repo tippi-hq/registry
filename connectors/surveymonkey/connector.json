@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "SurveyMonkey",
+  "description": "Create SurveyMonkey surveys, share them and analyze their results.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.surveymonkey.com/mcp",
+  "homepage": "https://www.surveymonkey.com",
+  "support": "https://help.surveymonkey.com/en/surveymonkey/integrations/claude-app/"
+}

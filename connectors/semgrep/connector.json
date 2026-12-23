@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Semgrep",
+  "description": "Review and triage Semgrep findings, manage rules and policies, and start scans.",
+  "category": "developer-tools-and-devops",
+  "url": "https://semgrep.dev/api/mcp",
+  "homepage": "https://semgrep.dev",
+  "support": "https://docs.semgrep.dev/mcp/overview"
+}

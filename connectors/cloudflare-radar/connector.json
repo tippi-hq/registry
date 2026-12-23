@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Cloudflare Radar",
+  "description": "Look up global internet traffic trends, outages, attacks and domain rankings from Cloudflare Radar.",
+  "category": "data-and-analytics",
+  "url": "https://radar.mcp.cloudflare.com/mcp",
+  "homepage": "https://developers.cloudflare.com/radar/",
+  "support": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+}

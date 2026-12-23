@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Harness",
+  "description": "Manage Harness pipelines, deployments, feature flags, cloud costs and security findings.",
+  "category": "developer-tools-and-devops",
+  "package": "npm:harness-mcp-v2@3.2.46",
+  "env": {
+    "HARNESS_API_KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Harness API key",
+      "helpUrl": "https://developer.harness.io/harness-platform/use-harness-platform/automation/api/add-and-manage-api-keys"
+    }
+  ],
+  "homepage": "https://www.harness.io",
+  "support": "https://github.com/harness/mcp-server/issues"
+}

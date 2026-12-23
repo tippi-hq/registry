@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Morningstar",
+  "description": "Search Morningstar investment research and data on funds, stocks and markets.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.morningstar.com/mcp",
+  "homepage": "https://www.morningstar.com",
+  "support": "https://developer.morningstar.com/content/documentation/morningstar-ai-integrations/morningstar-mcp-server/overview/morningstar-mcp-server"
+}

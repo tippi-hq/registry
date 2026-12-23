@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "LottieFiles",
+  "description": "Search, organize and update animations and projects in your LottieFiles workspace.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.lottiefiles.com/mcp",
+  "homepage": "https://lottiefiles.com",
+  "support": "https://lottiefiles.com/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Honeycomb",
+  "description": "Query Honeycomb traces, logs and metrics, and investigate SLOs and triggers.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.honeycomb.io/mcp",
+  "homepage": "https://www.honeycomb.io",
+  "support": "https://docs.honeycomb.io/integrations/mcp/"
+}

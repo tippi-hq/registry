@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Automox",
+  "description": "Manage devices, patches, policies and worklets in your Automox organization.",
+  "category": "developer-tools-and-devops",
+  "url": "https://console.automox.com/api/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Automox API key",
+      "helpUrl": "https://docs.automox.com/product/Product_Documentation/Settings/Managing_Keys.htm"
+    }
+  ],
+  "homepage": "https://www.automox.com",
+  "support": "https://github.com/AutomoxCommunity/automox-mcp/issues"
+}

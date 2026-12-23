@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Cal.com",
+  "description": "Manage Cal.com bookings, event types, schedules and availability.",
+  "category": "scheduling-and-booking",
+  "url": "https://mcp.cal.com/mcp",
+  "homepage": "https://cal.com",
+  "support": "https://cal.com/docs/mcp-server"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Jina AI",
+  "description": "Search the web, read pages as clean text, and run Jina embeddings and rerankers.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.jina.ai/v1",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Jina AI API key",
+      "helpUrl": "https://jina.ai/?sui=apikey"
+    }
+  ],
+  "homepage": "https://jina.ai",
+  "support": "https://github.com/jina-ai/MCP/issues"
+}

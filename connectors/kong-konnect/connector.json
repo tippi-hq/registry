@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Kong Konnect",
+  "description": "Manage Kong Konnect API gateways, routes, plugins and analytics.",
+  "category": "developer-tools-and-devops",
+  "url": "https://us.mcp.konghq.com/",
+  "homepage": "https://konghq.com/products/kong-konnect",
+  "support": "https://developer.konghq.com/konnect-platform/konnect-mcp/"
+}

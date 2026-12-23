@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Wix",
+  "description": "Search the Wix developer docs, write code for Wix and call Wix APIs on your sites.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.wix.com/mcp",
+  "homepage": "https://www.wix.com",
+  "support": "https://dev.wix.com/docs/api-reference/articles/wix-mcp/about-the-wix-mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Firecrawl",
+  "description": "Search the web and scrape, crawl and extract data from websites.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.firecrawl.dev/v2/mcp-oauth",
+  "homepage": "https://www.firecrawl.dev",
+  "support": "https://docs.firecrawl.dev/mcp-server"
+}

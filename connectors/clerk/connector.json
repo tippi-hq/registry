@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Clerk",
+  "description": "Manage Clerk applications, users and domains, and get Clerk SDK code snippets.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.clerk.com/mcp",
+  "homepage": "https://clerk.com",
+  "support": "https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server"
+}

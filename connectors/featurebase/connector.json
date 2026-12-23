@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Featurebase",
+  "description": "Search support conversations, review customer feedback and draft replies in Featurebase.",
+  "category": "sales-and-customer-support",
+  "url": "https://mcp.featurebase.app",
+  "homepage": "https://www.featurebase.app",
+  "support": "https://help.featurebase.app/en/articles/6144007-featurebase-mcp-server"
+}

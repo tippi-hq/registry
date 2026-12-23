@@ -1,0 +1,8 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Padlet",
+  "description": "Read, search, create and edit Padlet boards, posts, sections and comments.",
+  "category": "education-and-lms",
+  "url": "https://mcp.padlet.com/",
+  "homepage": "https://padlet.com"
+}

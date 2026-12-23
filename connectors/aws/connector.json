@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "AWS",
+  "description": "Call AWS APIs, run scripts against your AWS account and search AWS documentation.",
+  "category": "developer-tools-and-devops",
+  "url": "https://aws-mcp.us-east-1.api.aws/mcp",
+  "homepage": "https://aws.amazon.com",
+  "support": "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/getting-started-aws-mcp-server.html"
+}

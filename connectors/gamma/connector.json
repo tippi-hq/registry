@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Gamma",
+  "description": "Create, edit and export Gamma presentations, documents and webpages.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.gamma.app/mcp",
+  "homepage": "https://gamma.app",
+  "support": "https://developers.gamma.app/mcp/gamma-mcp-server"
+}

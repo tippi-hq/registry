@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Instatus",
+  "description": "Manage Instatus status pages, incidents, monitors and scheduled maintenance.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.instatus.com/mcp",
+  "homepage": "https://instatus.com",
+  "support": "https://instatus.com/help/mcp"
+}

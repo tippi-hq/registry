@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Pinecone",
+  "description": "Search Pinecone docs, and create, upsert to and query your Pinecone indexes.",
+  "category": "ai-and-machine-learning",
+  "package": "npm:@pinecone-database/mcp@0.4.0",
+  "env": {
+    "PINECONE_API_KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Pinecone API key",
+      "helpUrl": "https://app.pinecone.io/organizations/-/keys"
+    }
+  ],
+  "homepage": "https://www.pinecone.io",
+  "support": "https://github.com/pinecone-io/pinecone-mcp/issues"
+}

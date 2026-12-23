@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "CoinMarketCap",
+  "description": "Get live crypto prices, market caps, rankings and exchange data from CoinMarketCap.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.coinmarketcap.com/mcp",
+  "headers": {
+    "X-CMC-MCP-API-KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "CoinMarketCap API key",
+      "helpUrl": "https://coinmarketcap.com/api/dashboard/api-keys/"
+    }
+  ],
+  "homepage": "https://coinmarketcap.com",
+  "support": "https://coinmarketcap.com/api/mcp/"
+}

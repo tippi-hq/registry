@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "monday.com",
+  "description": "Read, create and update monday.com boards, items and updates.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.monday.com/mcp",
+  "homepage": "https://monday.com",
+  "support": "https://github.com/mondaycom/mcp/issues"
+}

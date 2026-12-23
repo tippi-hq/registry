@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Storyblok",
+  "description": "Manage Storyblok stories, components, assets and spaces through the Management API.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.storyblok.com/mcp",
+  "homepage": "https://www.storyblok.com",
+  "support": "https://www.storyblok.com/docs/tooling/mcp-server"
+}

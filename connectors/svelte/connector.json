@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Svelte",
+  "description": "Look up Svelte and SvelteKit documentation and check Svelte code for problems.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.svelte.dev/mcp",
+  "homepage": "https://svelte.dev",
+  "support": "https://svelte.dev/docs/mcp/overview"
+}

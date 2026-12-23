@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "JumpCloud",
+  "description": "Manage the users, groups and other resources in your JumpCloud organization.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.jumpcloud.com/v1",
+  "homepage": "https://jumpcloud.com",
+  "support": "https://jumpcloud.com/support/get-started-jumpcloud-mcp-server"
+}

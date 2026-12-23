@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Read AI",
+  "description": "Search Read AI meetings and read their transcripts, summaries and action items.",
+  "category": "productivity-and-project-management",
+  "url": "https://api.read.ai/mcp",
+  "homepage": "https://www.read.ai",
+  "support": "https://www.read.ai/post/read-ai-mcp-your-meetings-just-became-your-most-powerful-dev-tool"
+}

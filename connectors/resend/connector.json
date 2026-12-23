@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Resend",
+  "description": "Send and receive emails, and manage Resend contacts, broadcasts, templates, domains and webhooks.",
+  "category": "collaboration-and-communication",
+  "url": "https://mcp.resend.com/mcp",
+  "homepage": "https://resend.com",
+  "support": "https://resend.com/docs/mcp-server"
+}

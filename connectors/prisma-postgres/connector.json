@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Prisma Postgres",
+  "description": "Create and manage Prisma Postgres databases, backups and connection strings.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.prisma.io/mcp",
+  "homepage": "https://www.prisma.io/postgres",
+  "support": "https://www.prisma.io/docs/postgres/integrations/mcp-server"
+}

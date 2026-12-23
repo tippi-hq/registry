@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Perplexity",
+  "description": "Search the web and run research and reasoning queries with the Perplexity API.",
+  "category": "ai-and-machine-learning",
+  "url": "https://api.perplexity.ai/mcp",
+  "homepage": "https://www.perplexity.ai",
+  "support": "https://docs.perplexity.ai/docs/getting-started/integrations/mcp-server"
+}

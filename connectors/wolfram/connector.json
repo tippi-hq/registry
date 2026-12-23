@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Wolfram",
+  "description": "Compute answers and run Wolfram Language code using Wolfram|Alpha data and algorithms.",
+  "category": "data-and-analytics",
+  "url": "https://agenttools.wolfram.com/mcp",
+  "homepage": "https://www.wolfram.com",
+  "support": "https://www.wolfram.com/ai/mcp/cloud/wolfram-mcp-cloud/"
+}

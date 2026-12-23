@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Mercury",
+  "description": "Read Mercury account balances and transactions, and add notes or categories to transactions.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.mercury.com/mcp",
+  "homepage": "https://mercury.com",
+  "support": "https://docs.mercury.com/docs/what-is-mercury-mcp"
+}

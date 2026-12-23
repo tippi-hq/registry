@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Help Scout",
+  "description": "Search Help Scout conversations, customers and Docs articles, and pull reports.",
+  "category": "sales-and-customer-support",
+  "url": "https://mcp.helpscout.net/mcp",
+  "homepage": "https://www.helpscout.com",
+  "support": "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "GTmetrix",
+  "description": "Analyze web page performance with GTmetrix tests and reports.",
+  "category": "developer-tools-and-devops",
+  "url": "https://gtmetrix.com/mcp",
+  "homepage": "https://gtmetrix.com",
+  "support": "https://gtmetrix.com/ai-mcp/"
+}

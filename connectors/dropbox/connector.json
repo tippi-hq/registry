@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Dropbox",
+  "description": "Search, read, organize and share files and folders in Dropbox.",
+  "category": "document-and-file-management",
+  "url": "https://mcp.dropbox.com/mcp",
+  "homepage": "https://www.dropbox.com",
+  "support": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Descript",
+  "description": "Edit video and audio projects in your Descript Drive.",
+  "category": "design-and-creative-tools",
+  "url": "https://api.descript.com/v2/mcp",
+  "homepage": "https://www.descript.com",
+  "support": "https://docs.descriptapi.com/mcp"
+}

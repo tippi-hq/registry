@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Slides.com",
+  "description": "Create, edit and share Slides.com presentations.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.slides.com/",
+  "homepage": "https://slides.com",
+  "support": "https://slides.com/docs/connect-ai-tools"
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Financial Modeling Prep",
+  "description": "Get stock quotes, financial statements, ratios and market data from Financial Modeling Prep.",
+  "category": "finance-and-accounting",
+  "url": "https://financialmodelingprep.com/mcp",
+  "homepage": "https://site.financialmodelingprep.com"
+}

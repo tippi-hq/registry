@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Replicate",
+  "description": "Find and run AI models on Replicate and manage your predictions.",
+  "category": "ai-and-machine-learning",
+  "url": "https://mcp.replicate.com/sse",
+  "homepage": "https://replicate.com",
+  "support": "https://replicate.com/docs/reference/mcp"
+}

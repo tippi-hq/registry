@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Braze",
+  "description": "Read and manage Braze campaigns, Canvases, segments and customer engagement data.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.braze.com/mcp",
+  "homepage": "https://www.braze.com",
+  "support": "https://www.braze.com/docs/user_guide/brazeai/mcp_server/"
+}

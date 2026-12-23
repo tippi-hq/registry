@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Stripe",
+  "description": "Manage Stripe customers, payments, invoices and subscriptions, and search Stripe's docs.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.stripe.com",
+  "homepage": "https://stripe.com",
+  "support": "https://docs.stripe.com/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Hootsuite Lumen",
+  "description": "Track mentions and sentiment, find influencers and summarize competitor activity with Hootsuite.",
+  "category": "social-media",
+  "url": "https://mcp.hootsuite.com/lumen",
+  "homepage": "https://www.hootsuite.com",
+  "support": "https://www.hootsuite.com/integrations/mcp"
+}

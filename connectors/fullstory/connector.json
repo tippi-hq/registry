@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Fullstory",
+  "description": "Analyze Fullstory sessions, user behavior and product analytics.",
+  "category": "data-and-analytics",
+  "url": "https://api.fullstory.com/mcp/fullstory",
+  "homepage": "https://www.fullstory.com",
+  "support": "https://developer.fullstory.com/mcp/introduction/"
+}

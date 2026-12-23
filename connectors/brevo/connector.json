@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Brevo",
+  "description": "Manage Brevo contacts, email and SMS campaigns, transactional messages and CRM data.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.brevo.com/v1/brevo/mcp",
+  "homepage": "https://www.brevo.com",
+  "support": "https://developers.brevo.com/docs/mcp-protocol"
+}

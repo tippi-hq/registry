@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Generative Icons",
+  "description": "Search LottieFiles animated icons and get their files and code.",
+  "category": "design-and-creative-tools",
+  "url": "https://generativeicons.com/mcp",
+  "homepage": "https://generativeicons.com",
+  "support": "https://lottiefiles.com/mcp"
+}

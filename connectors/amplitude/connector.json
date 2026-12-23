@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Amplitude",
+  "description": "Query Amplitude charts, events, cohorts and experiments to understand product usage.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.amplitude.com/mcp",
+  "homepage": "https://amplitude.com",
+  "support": "https://amplitude.com/docs/amplitude-ai/amplitude-mcp"
+}

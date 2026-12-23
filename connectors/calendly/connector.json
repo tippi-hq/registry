@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Calendly",
+  "description": "View and manage Calendly event types, scheduled meetings and availability.",
+  "category": "scheduling-and-booking",
+  "url": "https://mcp.calendly.com",
+  "homepage": "https://calendly.com",
+  "support": "https://developer.calendly.com/calendly-mcp-server"
+}

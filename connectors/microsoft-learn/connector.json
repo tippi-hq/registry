@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Microsoft Learn",
+  "description": "Search and read official Microsoft documentation and code samples for Azure, .NET, Microsoft 365 and more.",
+  "category": "developer-tools-and-devops",
+  "url": "https://learn.microsoft.com/api/mcp",
+  "homepage": "https://learn.microsoft.com",
+  "support": "https://github.com/MicrosoftDocs/mcp/issues"
+}

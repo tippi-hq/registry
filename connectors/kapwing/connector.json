@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Kapwing",
+  "description": "Create, edit, caption, translate and dub videos in Kapwing.",
+  "category": "design-and-creative-tools",
+  "url": "https://www.kapwing.com/mcp",
+  "homepage": "https://www.kapwing.com",
+  "support": "https://www.kapwing.com/help/about-the-kapwing-mcp/"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Elastic",
+  "description": "Search and analyze data in your Elastic Serverless projects.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.elastic.co/mcp",
+  "homepage": "https://www.elastic.co",
+  "support": "https://www.elastic.co/docs/explore-analyze/ai-features/elastic-mcp-service"
+}

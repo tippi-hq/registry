@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Heroku",
+  "description": "Deploy and manage Heroku apps, dynos, add-ons and Postgres databases.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.heroku.com/mcp",
+  "homepage": "https://www.heroku.com",
+  "support": "https://devcenter.heroku.com/articles/heroku-remote-mcp-server"
+}

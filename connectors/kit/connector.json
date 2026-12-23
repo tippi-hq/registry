@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Kit",
+  "description": "Manage Kit subscribers, tags, sequences and broadcasts, and view analytics.",
+  "category": "marketing-and-social-media",
+  "url": "https://app.kit.com/mcp",
+  "homepage": "https://kit.com",
+  "support": "https://developers.kit.com/mcp/kit-mcp"
+}

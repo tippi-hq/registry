@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Contentful",
+  "description": "Create, edit and publish entries, assets and content types in your Contentful spaces.",
+  "category": "document-and-file-management",
+  "url": "https://mcp.contentful.com/mcp",
+  "homepage": "https://www.contentful.com",
+  "support": "https://github.com/contentful/contentful-mcp-server/issues"
+}

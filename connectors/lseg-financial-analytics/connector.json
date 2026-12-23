@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "LSEG Financial Analytics",
+  "description": "Price bonds, swaps, FX and options, and build yield curves with LSEG Financial Analytics.",
+  "category": "finance-and-accounting",
+  "url": "https://api.analytics.lseg.com/lfa/mcp",
+  "homepage": "https://www.lseg.com/en/data-analytics",
+  "support": "https://developers.lseg.com/en/api-catalog/lseg-financial-analytics/lseg-financial-analytics-apis/mcp"
+}

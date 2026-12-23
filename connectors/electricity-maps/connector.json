@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Electricity Maps",
+  "description": "Get electricity mix, carbon intensity, prices and forecasts for power grids worldwide.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.electricitymaps.com/mcp",
+  "homepage": "https://www.electricitymaps.com",
+  "support": "https://app.electricitymaps.com/mcp"
+}

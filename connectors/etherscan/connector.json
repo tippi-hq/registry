@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Etherscan",
+  "description": "Look up Ethereum balances, transactions, token transfers and contracts on Etherscan.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp-keyless.etherscan.io/mcp",
+  "homepage": "https://etherscan.io",
+  "support": "https://docs.etherscan.io/build-with-ai/mcp"
+}

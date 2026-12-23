@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Kagi",
+  "description": "Search the web, news and videos with Kagi and fetch pages as Markdown.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.kagi.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Kagi API key",
+      "helpUrl": "https://kagi.com/api/keys"
+    }
+  ],
+  "homepage": "https://kagi.com",
+  "support": "https://github.com/kagisearch/kagimcp/issues"
+}

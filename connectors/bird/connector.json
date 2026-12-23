@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Bird",
+  "description": "Send and receive email, SMS, WhatsApp and voice messages through Bird.",
+  "category": "collaboration-and-communication",
+  "url": "https://mcp.bird.com",
+  "homepage": "https://bird.com",
+  "support": "https://bird.com/docs/ai/mcp-server"
+}

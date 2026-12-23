@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Gorgias",
+  "description": "Read and manage Gorgias tickets, customers, macros and other help desk data.",
+  "category": "sales-and-customer-support",
+  "url": "https://mcp.gorgias.com/mcp",
+  "homepage": "https://www.gorgias.com",
+  "support": "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-gorgias-6310546"
+}

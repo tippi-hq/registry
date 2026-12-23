@@ -1,0 +1,8 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Kiwi.com",
+  "description": "Search one-way and return flights on Kiwi.com and get booking links.",
+  "category": "scheduling-and-booking",
+  "url": "https://mcp.kiwi.com",
+  "homepage": "https://www.kiwi.com"
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Chroma",
+  "description": "Create collections and add, query and manage documents in a Chroma Cloud database.",
+  "category": "ai-and-machine-learning",
+  "package": "pypi:chroma-mcp@0.2.6",
+  "env": {
+    "CHROMA_CLIENT_TYPE": "cloud",
+    "CHROMA_TENANT": "{inputs.tenant}",
+    "CHROMA_DATABASE": "{inputs.database}",
+    "CHROMA_API_KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "tenant",
+      "label": "Chroma Cloud tenant ID",
+      "helpUrl": "https://docs.trychroma.com/cloud/getting-started",
+      "secret": false
+    },
+    {
+      "id": "database",
+      "label": "Chroma Cloud database name",
+      "helpUrl": "https://docs.trychroma.com/cloud/getting-started",
+      "secret": false
+    },
+    {
+      "id": "apiKey",
+      "label": "Chroma Cloud API key",
+      "helpUrl": "https://docs.trychroma.com/cloud/getting-started"
+    }
+  ],
+  "homepage": "https://www.trychroma.com",
+  "support": "https://github.com/chroma-core/chroma-mcp/issues"
+}

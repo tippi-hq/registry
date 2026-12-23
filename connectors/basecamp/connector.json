@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Basecamp",
+  "description": "Work with Basecamp projects, to-dos, message boards, docs and schedules.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.basecamp.com/mcp",
+  "homepage": "https://basecamp.com",
+  "support": "https://basecamp.com/ai"
+}

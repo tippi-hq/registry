@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Prefect",
+  "description": "Inspect Prefect Cloud flow runs, logs and deployments, and diagnose failures.",
+  "category": "data-and-analytics",
+  "url": "https://prefect.fastmcp.app/mcp",
+  "homepage": "https://www.prefect.io",
+  "support": "https://docs.prefect.io/v3/how-to-guides/ai/use-prefect-mcp-server"
+}

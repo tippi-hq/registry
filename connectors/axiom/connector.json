@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Axiom",
+  "description": "Query your Axiom datasets with APL, explore schemas and investigate logs and events.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.axiom.co/mcp",
+  "homepage": "https://axiom.co",
+  "support": "https://axiom.co/docs/console/intelligence/mcp-server"
+}

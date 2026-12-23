@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Apify",
+  "description": "Find and run Apify Actors to scrape websites and collect the results.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.apify.com",
+  "homepage": "https://apify.com",
+  "support": "https://docs.apify.com/platform/integrations/mcp"
+}

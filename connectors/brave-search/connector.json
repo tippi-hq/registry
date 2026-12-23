@@ -1,0 +1,23 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Brave Search",
+  "description": "Search the web, news, images and videos with the Brave Search API.",
+  "category": "data-and-analytics",
+  "package": "npm:@brave/brave-search-mcp-server@2.2.0",
+  "args": [
+    "--transport",
+    "stdio"
+  ],
+  "env": {
+    "BRAVE_API_KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Brave Search API key",
+      "helpUrl": "https://api-dashboard.search.brave.com/app/keys"
+    }
+  ],
+  "homepage": "https://brave.com/search/api/",
+  "support": "https://github.com/brave/brave-search-mcp-server/issues"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Greenhouse",
+  "description": "Search and update Greenhouse candidates, applications, jobs and interviews.",
+  "category": "hr-and-recruiting",
+  "url": "https://mcp.greenhouse.io/mcp",
+  "homepage": "https://www.greenhouse.com",
+  "support": "https://support.greenhouse.io/hc/en-us/articles/52096319906971"
+}

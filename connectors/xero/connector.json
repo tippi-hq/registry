@@ -1,0 +1,26 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Xero",
+  "description": "Read and create Xero invoices, contacts, payments and accounting reports.",
+  "category": "finance-and-accounting",
+  "package": "npm:@xeroapi/xero-mcp-server@0.0.18",
+  "env": {
+    "XERO_CLIENT_ID": "{inputs.clientId}",
+    "XERO_CLIENT_SECRET": "{inputs.clientSecret}"
+  },
+  "inputs": [
+    {
+      "id": "clientId",
+      "label": "Xero Custom Connection client ID",
+      "helpUrl": "https://developer.xero.com/app/manage",
+      "secret": false
+    },
+    {
+      "id": "clientSecret",
+      "label": "Xero Custom Connection client secret",
+      "helpUrl": "https://developer.xero.com/app/manage"
+    }
+  ],
+  "homepage": "https://www.xero.com",
+  "support": "https://github.com/XeroAPI/xero-mcp-server/issues"
+}

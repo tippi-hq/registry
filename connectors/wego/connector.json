@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Wego",
+  "description": "Search live flight and hotel prices, schedules and booking links on Wego.",
+  "category": "scheduling-and-booking",
+  "url": "https://mcp.wego.com/public-app/v1/mcp",
+  "homepage": "https://www.wego.com",
+  "support": "https://agents.wego.com/mcp/"
+}

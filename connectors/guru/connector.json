@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Guru",
+  "description": "Search, read, draft and update knowledge cards in Guru.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.api.getguru.com/mcp",
+  "homepage": "https://www.getguru.com",
+  "support": "https://developer.getguru.com/docs/guru-mcp-server-overview"
+}

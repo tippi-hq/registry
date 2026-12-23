@@ -1,0 +1,8 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Dice",
+  "description": "Search tech job listings on Dice.",
+  "category": "hr-and-recruiting",
+  "url": "https://mcp.dice.com/mcp",
+  "homepage": "https://www.dice.com"
+}

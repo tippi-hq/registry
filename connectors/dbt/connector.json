@@ -1,0 +1,35 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "dbt",
+  "description": "Explore dbt models and lineage, query Semantic Layer metrics and manage dbt platform jobs.",
+  "category": "data-and-analytics",
+  "package": "pypi:dbt-mcp@2.10.4",
+  "env": {
+    "DBT_HOST": "{inputs.host}",
+    "DBT_TOKEN": "{inputs.token}",
+    "DBT_PROD_ENV_ID": "{inputs.prodEnvId}",
+    "DISABLE_DBT_CLI": "true",
+    "DISABLE_LSP": "true"
+  },
+  "inputs": [
+    {
+      "id": "host",
+      "label": "dbt platform host, e.g. cloud.getdbt.com",
+      "helpUrl": "https://docs.getdbt.com/docs/cloud/about-cloud/access-regions-ip-addresses",
+      "secret": false
+    },
+    {
+      "id": "token",
+      "label": "dbt service token or personal access token",
+      "helpUrl": "https://docs.getdbt.com/docs/dbt-cloud-apis/user-tokens"
+    },
+    {
+      "id": "prodEnvId",
+      "label": "Production environment ID",
+      "helpUrl": "https://docs.getdbt.com/docs/dbt-ai/mcp-find-ids",
+      "secret": false
+    }
+  ],
+  "homepage": "https://www.getdbt.com",
+  "support": "https://github.com/dbt-labs/dbt-mcp/issues"
+}

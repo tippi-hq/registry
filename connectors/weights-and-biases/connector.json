@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Weights & Biases",
+  "description": "Query W&B runs, metrics and Weave traces, and create reports.",
+  "category": "ai-and-machine-learning",
+  "url": "https://mcp.withwandb.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "W&B API key",
+      "helpUrl": "https://wandb.ai/authorize"
+    }
+  ],
+  "homepage": "https://wandb.ai/site",
+  "support": "https://docs.wandb.ai/platform/mcp-server"
+}

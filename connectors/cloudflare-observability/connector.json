@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Cloudflare Observability",
+  "description": "Query Workers logs and analytics to debug errors and performance issues in your Cloudflare account.",
+  "category": "developer-tools-and-devops",
+  "url": "https://observability.mcp.cloudflare.com/mcp",
+  "homepage": "https://developers.cloudflare.com/workers/observability/",
+  "support": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+}

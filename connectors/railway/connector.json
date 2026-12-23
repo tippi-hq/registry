@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Railway",
+  "description": "Create, deploy and debug Railway projects, services, environments and deployments.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.railway.com",
+  "homepage": "https://railway.com",
+  "support": "https://docs.railway.com/reference/mcp-server"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Hootsuite Perch",
+  "description": "Draft, plan and schedule social posts in Hootsuite, use your content library and review performance.",
+  "category": "social-media",
+  "url": "https://mcp.hootsuite.com/perch",
+  "homepage": "https://www.hootsuite.com",
+  "support": "https://www.hootsuite.com/integrations/mcp"
+}

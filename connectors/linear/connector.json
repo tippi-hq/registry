@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Linear",
+  "description": "Read, create and update Linear issues, projects and comments.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.linear.app/mcp",
+  "homepage": "https://linear.app",
+  "support": "https://linear.app/docs/mcp"
+}

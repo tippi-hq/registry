@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "BugHerd",
+  "description": "Read and manage website feedback and bug reports in your BugHerd projects.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.bugherd.com/mcp",
+  "homepage": "https://bugherd.com",
+  "support": "https://bugherd.com/feature/mcp"
+}

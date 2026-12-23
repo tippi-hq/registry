@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Listen Notes",
+  "description": "Search podcasts and episodes, find PR leads and get speaker-labeled transcripts from Listen Notes.",
+  "category": "entertainment-and-media",
+  "url": "https://mcp.listennotes.com/mcp/",
+  "homepage": "https://www.listennotes.com",
+  "support": "https://www.listennotes.com/api/mcp/"
+}

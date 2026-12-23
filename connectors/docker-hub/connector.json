@@ -1,0 +1,28 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Docker Hub",
+  "description": "Search Docker Hub images and manage your repositories and tags.",
+  "category": "developer-tools-and-devops",
+  "package": "oci:docker.io/mcp/dockerhub@sha256:76454af4edfd21571d9740113104d0d9f707220453d1c8f7c9971b21848d4248",
+  "args": [
+    "--transport=stdio",
+    "--username={inputs.username}"
+  ],
+  "env": {
+    "HUB_PAT_TOKEN": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "username",
+      "label": "Docker Hub username",
+      "secret": false
+    },
+    {
+      "id": "apiKey",
+      "label": "Docker Hub personal access token",
+      "helpUrl": "https://docs.docker.com/security/access-tokens/"
+    }
+  ],
+  "homepage": "https://hub.docker.com",
+  "support": "https://github.com/docker/hub-mcp/issues"
+}

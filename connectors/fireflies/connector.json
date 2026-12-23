@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Fireflies.ai",
+  "description": "Search, summarize and act on Fireflies meeting transcripts and notes.",
+  "category": "productivity-and-project-management",
+  "url": "https://api.fireflies.ai/mcp",
+  "homepage": "https://fireflies.ai",
+  "support": "https://docs.fireflies.ai/mcp-tools/overview"
+}

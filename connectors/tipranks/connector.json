@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "TipRanks",
+  "description": "Get analyst ratings, price targets, Smart Scores and market data for stocks.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.tipranks.com/mcp/",
+  "homepage": "https://www.tipranks.com",
+  "support": "https://mcp.tipranks.com/docs"
+}

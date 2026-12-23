@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Pulumi",
+  "description": "Query Pulumi stacks, search cloud resources, read policy results and look up Pulumi Registry provider schemas.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.ai.pulumi.com/mcp",
+  "homepage": "https://www.pulumi.com",
+  "support": "https://www.pulumi.com/docs/iac/guides/ai-integration/mcp-server/"
+}

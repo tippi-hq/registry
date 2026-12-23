@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Kajabi",
+  "description": "Manage Kajabi sites, products, pages, contacts and offers.",
+  "category": "education-and-lms",
+  "url": "https://mcp.kajabi.com/mcp",
+  "homepage": "https://www.kajabi.com",
+  "support": "https://help.kajabi.com/articles/api-integrations/connect-kajabi-to-claude-or-chatgpt"
+}

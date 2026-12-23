@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Vimeo",
+  "description": "Search, review and update videos, details and transcripts in your Vimeo library.",
+  "category": "entertainment-and-media",
+  "url": "https://mcp.vimeo.com/mcp",
+  "homepage": "https://vimeo.com",
+  "support": "https://help.vimeo.com/hc/en-us/articles/49442010684689-How-to-connect-your-Vimeo-account-to-Claude-MCP-Server"
+}

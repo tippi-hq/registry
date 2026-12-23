@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Plain",
+  "description": "Read and manage Plain support threads, customers, tenants and help center articles.",
+  "category": "sales-and-customer-support",
+  "url": "https://mcp.plain.com/mcp",
+  "homepage": "https://www.plain.com",
+  "support": "https://www.plain.com/docs/agents/mcp-server"
+}

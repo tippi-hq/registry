@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "LangSmith",
+  "description": "Read LangSmith traces, threads, prompts, datasets and experiments.",
+  "category": "ai-and-machine-learning",
+  "url": "https://api.smith.langchain.com/mcp",
+  "homepage": "https://www.langchain.com/langsmith",
+  "support": "https://docs.langchain.com/langsmith/langsmith-mcp-server"
+}

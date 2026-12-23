@@ -1,0 +1,20 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Azure DevOps",
+  "description": "Work with Azure DevOps work items, repos, pull requests, pipelines and wikis.",
+  "category": "developer-tools-and-devops",
+  "package": "npm:@azure-devops/mcp@2.11.1",
+  "args": [
+    "{inputs.organization}"
+  ],
+  "inputs": [
+    {
+      "id": "organization",
+      "label": "Azure DevOps organization name",
+      "helpUrl": "https://dev.azure.com",
+      "secret": false
+    }
+  ],
+  "homepage": "https://azure.microsoft.com/products/devops",
+  "support": "https://github.com/microsoft/azure-devops-mcp/issues"
+}

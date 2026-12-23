@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Close",
+  "description": "Manage Close leads, contacts, opportunities and activities in your sales pipeline.",
+  "category": "crm",
+  "url": "https://mcp.close.com/mcp",
+  "homepage": "https://close.com",
+  "support": "https://help.close.com/docs/mcp-server"
+}

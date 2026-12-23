@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "PayPal",
+  "description": "Create PayPal invoices, orders and refunds, and look up transactions and disputes.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.paypal.com/mcp",
+  "homepage": "https://www.paypal.com",
+  "support": "https://developer.paypal.com/tools/mcp-server/"
+}

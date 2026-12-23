@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "OpenRouter",
+  "description": "Look up OpenRouter models, prices, credits and rankings, and send test chats.",
+  "category": "ai-and-machine-learning",
+  "url": "https://mcp.openrouter.ai/mcp",
+  "homepage": "https://openrouter.ai",
+  "support": "https://openrouter.ai/docs/guides/overview/mcp-server"
+}

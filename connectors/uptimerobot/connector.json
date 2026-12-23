@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "UptimeRobot",
+  "description": "Create website and API monitors, check uptime stats and triage incidents.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.uptimerobot.com/mcp",
+  "homepage": "https://uptimerobot.com",
+  "support": "https://uptimerobot.com/mcp/"
+}

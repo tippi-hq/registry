@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Jitsu",
+  "description": "Manage Jitsu data pipelines: destinations, streams, connections, functions and live events.",
+  "category": "data-and-analytics",
+  "url": "https://use.jitsu.com/mcp",
+  "homepage": "https://jitsu.com",
+  "support": "https://jitsu.com/docs/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Airbyte",
+  "description": "Manage Airbyte connections and syncs, read job logs and query data from your sources.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.airbyte.com/mcp",
+  "homepage": "https://airbyte.com",
+  "support": "https://docs.airbyte.com/platform/airbyte-mcp"
+}

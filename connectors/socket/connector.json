@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Socket",
+  "description": "Check open-source packages for supply chain risks, vulnerabilities and security alerts.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.socket.dev/",
+  "homepage": "https://socket.dev",
+  "support": "https://docs.socket.dev/docs/remote-socket-mcp"
+}

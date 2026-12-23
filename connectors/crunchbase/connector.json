@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Crunchbase",
+  "description": "Look up companies, funding rounds, investors, people and acquisitions in Crunchbase.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.crunchbase.com",
+  "homepage": "https://www.crunchbase.com",
+  "support": "https://data.crunchbase.com/docs/mcp-overview"
+}

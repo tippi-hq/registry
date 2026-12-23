@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Algolia",
+  "description": "Search and manage your Algolia indices, records and settings.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.algolia.com/mcp",
+  "homepage": "https://www.algolia.com",
+  "support": "https://www.algolia.com/doc/guides/model-context-protocol/productivity-mcp"
+}

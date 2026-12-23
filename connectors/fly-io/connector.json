@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Fly.io",
+  "description": "Manage Fly.io apps, Machines, volumes, secrets and Managed Postgres.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.fly.io",
+  "homepage": "https://fly.io",
+  "support": "https://fly.io/docs/mcp/"
+}

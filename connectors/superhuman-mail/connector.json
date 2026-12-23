@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Superhuman Mail",
+  "description": "Search email, draft replies, send messages and manage calendar events in Superhuman Mail.",
+  "category": "collaboration-and-communication",
+  "url": "https://mcp.mail.superhuman.com/mcp",
+  "homepage": "https://superhuman.com",
+  "support": "https://help.superhuman.com/hc/en-us/articles/46005696690317-Superhuman-Mail-MCP-Server"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "ZoomInfo",
+  "description": "Search and enrich B2B companies and contacts with ZoomInfo data.",
+  "category": "sales-and-customer-support",
+  "url": "https://mcp.zoominfo.com/mcp",
+  "homepage": "https://www.zoominfo.com",
+  "support": "https://docs.zoominfo.com/docs/connect-to-zoominfo-mcp"
+}

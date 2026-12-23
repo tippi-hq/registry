@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Instacart",
+  "description": "Turn recipes and grocery lists into Instacart shopping pages.",
+  "category": "e-commerce",
+  "url": "https://mcp.instacart.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Instacart Developer Platform API key",
+      "helpUrl": "https://docs.instacart.com/developer_platform_api/get_started/api-keys"
+    }
+  ],
+  "homepage": "https://www.instacart.com",
+  "support": "https://docs.instacart.com/developer_platform_api/guide/tutorials/mcp/"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "MongoDB",
+  "description": "Query MongoDB databases and inspect collections, indexes and schemas (read-only).",
+  "category": "developer-tools-and-devops",
+  "package": "npm:mongodb-mcp-server@3.6.0",
+  "args": [
+    "--readOnly"
+  ],
+  "env": {
+    "MDB_MCP_CONNECTION_STRING": "{inputs.connectionString}"
+  },
+  "inputs": [
+    {
+      "id": "connectionString",
+      "label": "MongoDB connection string",
+      "helpUrl": "https://www.mongodb.com/docs/manual/reference/connection-string/"
+    }
+  ],
+  "homepage": "https://www.mongodb.com",
+  "support": "https://github.com/mongodb-js/mongodb-mcp-server/issues"
+}

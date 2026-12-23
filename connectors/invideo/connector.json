@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "invideo",
+  "description": "Create and edit videos in invideo from text prompts.",
+  "category": "entertainment-and-media",
+  "url": "https://mcp.invideo.io/mcp",
+  "homepage": "https://invideo.io",
+  "support": "https://invideo.io/mcp/"
+}

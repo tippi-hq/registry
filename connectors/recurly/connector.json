@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Recurly",
+  "description": "Search Recurly's product documentation and API reference.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.recurly.com/mcp",
+  "homepage": "https://recurly.com",
+  "support": "https://docs.recurly.com/recurly-subscriptions/docs/compass-public-mcp-server"
+}

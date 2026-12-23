@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Tableau",
+  "description": "Search Tableau Cloud workbooks, views and data sources and query published data.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.tableau.com",
+  "homepage": "https://www.tableau.com",
+  "support": "https://tableau.github.io/tableau-mcp/"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Elfsight",
+  "description": "Create, configure and publish Elfsight website widgets across your projects.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.elfsight.com/mcp",
+  "homepage": "https://elfsight.com",
+  "support": "https://github.com/elfsight/elfsight-mcp/issues"
+}

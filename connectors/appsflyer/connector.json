@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "AppsFlyer",
+  "description": "Analyze app marketing campaigns, attribution and performance data in AppsFlyer.",
+  "category": "advertising-and-marketing",
+  "url": "https://mcp.appsflyer.com/auth/mcp",
+  "homepage": "https://www.appsflyer.com",
+  "support": "https://support.appsflyer.com/hc/en-us/articles/36349070304785--Beta-AppsFlyer-MCP"
+}

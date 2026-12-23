@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Files.com",
+  "description": "Upload, download and manage files, folders, users and automations on your Files.com site.",
+  "category": "document-and-file-management",
+  "package": "pypi:files-com-mcp@2.0.110",
+  "env": {
+    "FILES_COM_API_KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Files.com API key",
+      "helpUrl": "https://www.files.com/docs/security/authentication-and-credentials/api-keys"
+    }
+  ],
+  "homepage": "https://www.files.com",
+  "support": "https://github.com/Files-com/files-mcp/issues"
+}

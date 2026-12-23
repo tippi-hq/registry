@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Studocu",
+  "description": "Find study documents and courses on Studocu, and make quizzes from your study projects.",
+  "category": "education-and-lms",
+  "url": "https://agent-os-mcp.alpha.studocu.com/mcp",
+  "homepage": "https://www.studocu.com",
+  "support": "https://www.studocu.com/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Autodesk Product Help",
+  "description": "Search and read official help documentation for more than 110 Autodesk products.",
+  "category": "design-and-creative-tools",
+  "url": "https://api.aps.autodesk.com/knowledge/public/v1/mcp",
+  "homepage": "https://help.autodesk.com",
+  "support": "https://help.autodesk.com/view/ADSKMCP/ENU/?guid=ADSKMCP_KnowledgeMcp_autodesk_product_help_mcp_server_html"
+}

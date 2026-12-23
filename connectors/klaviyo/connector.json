@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Klaviyo",
+  "description": "Work with Klaviyo profiles, lists, segments, campaigns, flows and reports.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.klaviyo.com/mcp",
+  "homepage": "https://www.klaviyo.com",
+  "support": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server"
+}

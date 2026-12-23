@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Todoist",
+  "description": "Read, add and update Todoist tasks, projects and comments.",
+  "category": "productivity-and-project-management",
+  "url": "https://ai.todoist.net/mcp",
+  "homepage": "https://www.todoist.com",
+  "support": "https://github.com/Doist/todoist-mcp/issues"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Cloudflare Docs",
+  "description": "Search Cloudflare's developer documentation for Workers, R2, DNS, Zero Trust and other products.",
+  "category": "developer-tools-and-devops",
+  "url": "https://docs.mcp.cloudflare.com/mcp",
+  "homepage": "https://developers.cloudflare.com",
+  "support": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+}

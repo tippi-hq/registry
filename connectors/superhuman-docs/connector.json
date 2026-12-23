@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Superhuman Docs",
+  "description": "Read and edit Superhuman Docs (formerly Coda) docs, pages and tables.",
+  "category": "productivity-and-project-management",
+  "url": "https://coda.io/apis/mcp",
+  "homepage": "https://coda.io",
+  "support": "https://coda.io/resources/guides/getting_started_with_coda_mcp"
+}

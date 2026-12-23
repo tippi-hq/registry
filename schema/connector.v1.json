@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "title": "tippi Registry connector (v1)",
+  "description": "One MCP server listed in the tippi Registry. The folder name is the connector's id; the logo is logo.svg or logo.png in the same folder. Anything the server publishes itself (tools, sign-in type, version) is read from the server, not written here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "description", "category"],
+  "properties": {
+    "$schema": {
+      "description": "Optional, for editor support.",
+      "const": "https://cdn.tippi.dev/registry/schemas/connector/v1.json"
+    },
+    "name": {
+      "description": "Display name.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60,
+      "pattern": "^\\S(.*\\S)?$"
+    },
+    "description": {
+      "description": "One line for the list.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 140,
+      "pattern": "^[^\\r\\n]*\\S$"
+    },
+    "category": {
+      "description": "One fixed category (mirrors Composio's toolkit categories).",
+      "enum": [
+        "developer-tools-and-devops",
+        "collaboration-and-communication",
+        "ai-and-machine-learning",
+        "document-and-file-management",
+        "productivity-and-project-management",
+        "crm",
+        "entertainment-and-media",
+        "education-and-lms",
+        "design-and-creative-tools",
+        "marketing-and-social-media",
+        "scheduling-and-booking",
+        "e-commerce",
+        "finance-and-accounting",
+        "sales-and-customer-support",
+        "hr-and-recruiting",
+        "social-media",
+        "workflow-automation",
+        "data-and-analytics",
+        "advertising-and-marketing"
+      ]
+    },
+    "url": {
+      "description": "A hosted server's HTTPS address (Streamable HTTP preferred; SSE allowed).",
+      "$ref": "#/$defs/httpsUrl"
+    },
+    "package": {
+      "description": "A local server, run in the project sandbox, pinned to an exact version: npm:<name>@<semver>, pypi:<name>@<version> or oci:<image>@sha256:<digest>.",
+      "type": "string",
+      "anyOf": [
+        { "pattern": "^npm:(@[a-z0-9~][a-z0-9._~-]*/)?[a-z0-9~][a-z0-9._~-]*@(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(-[0-9A-Za-z-]+(\\.[0-9A-Za-z-]+)*)?(\\+[0-9A-Za-z-]+(\\.[0-9A-Za-z-]+)*)?$" },
+        { "pattern": "^pypi:[A-Za-z0-9]([A-Za-z0-9._-]*[A-Za-z0-9])?@\\d+(\\.\\d+)*((a|b|rc)\\d+)?(\\.post\\d+)?(\\.dev\\d+)?$" },
+        { "pattern": "^oci:[a-z0-9][a-z0-9._-]*(:[0-9]+)?(/[a-z0-9][a-z0-9._-]*)*@sha256:[a-f0-9]{64}$" }
+      ]
+    },
+    "inputs": {
+      "description": "Values the user enters when the server doesn't use standard MCP sign-in, such as an API key. Referenced as {inputs.<id>} in headers, env or args.",
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,39}$" },
+          "label": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "helpUrl": { "$ref": "#/$defs/httpsUrl" },
+          "secret": {
+            "description": "Stored in the Keychain. Defaults to true.",
+            "type": "boolean",
+            "default": true
+          }
+        }
+      }
+    },
+    "headers": {
+      "description": "Hosted servers only: extra HTTP headers, e.g. the API key.",
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^[A-Za-z0-9!#$%&'*+.^_`|~-]{1,64}$" },
+      "additionalProperties": { "type": "string", "maxLength": 1024 }
+    },
+    "args": {
+      "description": "Local servers only: command-line arguments.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "maxLength": 1024 }
+    },
+    "env": {
+      "description": "Local servers only: environment variables.",
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,63}$" },
+      "additionalProperties": { "type": "string", "maxLength": 1024 }
+    },
+    "homepage": {
+      "description": "The tool's website.",
+      "$ref": "#/$defs/httpsUrl"
+    },
+    "support": {
+      "description": "HTTPS link to the publisher's help page or issue tracker, shown as \"Get help from <publisher>\". No email addresses.",
+      "$ref": "#/$defs/httpsUrl"
+    }
+  },
+  "oneOf": [
+    { "required": ["url"] },
+    { "required": ["package"] }
+  ],
+  "allOf": [
+    {
+      "if": { "required": ["url"] },
+      "then": { "properties": { "args": false, "env": false } }
+    },
+    {
+      "if": { "required": ["package"] },
+      "then": { "properties": { "headers": false } }
+    }
+  ],
+  "$defs": {
+    "httpsUrl": {
+      "type": "string",
+      "format": "uri",
+      "maxLength": 2048,
+      "pattern": "^https://[^\\s/?#@]+([/?#][^\\s]*)?$"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Exa",
+  "description": "Search the web and fetch page contents with the Exa search engine.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.exa.ai/mcp?login",
+  "homepage": "https://exa.ai",
+  "support": "https://exa.ai/docs/get-started/exa-mcp"
+}

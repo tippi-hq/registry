@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "CircleCI",
+  "description": "Check CircleCI pipelines, find failed builds, and read job logs and test results.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.circleci.com/v1/mcp",
+  "homepage": "https://circleci.com",
+  "support": "https://circleci.com/docs/guides/toolkit/connecting-to-the-circleci-mcp-server/"
+}

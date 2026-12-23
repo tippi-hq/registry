@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "WhatsApp Business Tools",
+  "description": "Set up WhatsApp Business accounts, phone numbers, message templates and webhooks, and send test messages.",
+  "category": "collaboration-and-communication",
+  "url": "https://mcp.facebook.com/whatsapp_business_tools",
+  "homepage": "https://business.whatsapp.com",
+  "support": "https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp"
+}

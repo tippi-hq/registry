@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Airbridge GO",
+  "description": "Read app ad campaign performance, write ads and launch or pause campaigns in Airbridge GO.",
+  "category": "advertising-and-marketing",
+  "url": "https://mcp.go.airbridge.io/mcp",
+  "homepage": "https://go.airbridge.io",
+  "support": "https://go.airbridge.io/mcp"
+}

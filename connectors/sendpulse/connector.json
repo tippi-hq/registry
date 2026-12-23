@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "SendPulse",
+  "description": "Manage SendPulse email campaigns, contacts, CRM deals and chatbots.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.sendpulse.com/mcp",
+  "homepage": "https://sendpulse.com",
+  "support": "https://sendpulse.com/knowledge-base/account-settings/mcp-server"
+}

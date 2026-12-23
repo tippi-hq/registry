@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Activepieces",
+  "description": "Build, test and run Activepieces automation flows and manage tables in Activepieces Cloud.",
+  "category": "workflow-automation",
+  "url": "https://cloud.activepieces.com/mcp/platform",
+  "homepage": "https://www.activepieces.com",
+  "support": "https://www.activepieces.com/docs/mcp/overview"
+}

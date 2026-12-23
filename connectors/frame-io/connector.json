@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Frame.io",
+  "description": "Find and organize media, read review comments and create share links in Frame.io.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.frame.io/v1/mcp",
+  "homepage": "https://frame.io",
+  "support": "https://developer.frame.io/platform/v4/docs/mcp/frame-io-mcp"
+}

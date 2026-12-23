@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Lucid",
+  "description": "Create, search, edit and share Lucidchart and Lucidspark diagrams and boards.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.lucid.app/mcp",
+  "homepage": "https://lucid.co",
+  "support": "https://help.lucid.co/hc/en-us/articles/42578801807508-Integrate-Lucid-with-AI-tools-using-the-Lucid-MCP-server"
+}

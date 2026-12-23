@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Zapier",
+  "description": "Run actions across the apps connected to your Zapier account.",
+  "category": "workflow-automation",
+  "url": "https://mcp.zapier.com/api/v1/connect",
+  "homepage": "https://zapier.com",
+  "support": "https://docs.zapier.com/mcp/home"
+}

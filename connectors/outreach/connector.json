@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Outreach",
+  "description": "Find Outreach prospects, accounts and sequences and get insights on your deals.",
+  "category": "sales-and-customer-support",
+  "url": "https://api.outreach.io/mcp",
+  "homepage": "https://www.outreach.ai",
+  "support": "https://support.outreach.io/hc/en-us/articles/46370115253403-Outreach-MCP-Server"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Pylon",
+  "description": "Work with Pylon issues, accounts, contacts and other support data.",
+  "category": "sales-and-customer-support",
+  "url": "https://mcp.usepylon.com",
+  "homepage": "https://www.usepylon.com",
+  "support": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp"
+}

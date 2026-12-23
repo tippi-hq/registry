@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "PandaDoc",
+  "description": "Create, send and track PandaDoc documents and their signatures.",
+  "category": "document-and-file-management",
+  "url": "https://mcp.pandadoc.com/v1/mcp",
+  "homepage": "https://www.pandadoc.com",
+  "support": "https://developers.pandadoc.com/docs/getting-started-with-mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Neon",
+  "description": "Create and manage Neon Postgres projects, branches and databases, and run SQL queries.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.neon.tech/mcp",
+  "homepage": "https://neon.com",
+  "support": "https://neon.com/docs/ai/neon-mcp-server"
+}

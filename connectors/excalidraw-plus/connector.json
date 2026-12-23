@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Excalidraw+",
+  "description": "Create, read and edit drawings in your Excalidraw+ workspace.",
+  "category": "design-and-creative-tools",
+  "url": "https://api.excalidraw.com/api/v1/mcp",
+  "homepage": "https://plus.excalidraw.com",
+  "support": "https://plus.excalidraw.com/docs/mcp"
+}

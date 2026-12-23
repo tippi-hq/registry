@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Nuxt",
+  "description": "Search the Nuxt documentation, modules, deployment guides and blog posts.",
+  "category": "developer-tools-and-devops",
+  "url": "https://nuxt.com/mcp",
+  "homepage": "https://nuxt.com",
+  "support": "https://nuxt.com/docs/4.x/guide/ai/mcp"
+}

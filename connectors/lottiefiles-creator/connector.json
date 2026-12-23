@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "LottieFiles Creator",
+  "description": "Build Lottie animations with layers and keyframes and export them as Lottie, MP4, WebM or GIF.",
+  "category": "design-and-creative-tools",
+  "url": "https://creator.mcp.lottiefiles.com/mcp",
+  "homepage": "https://lottiefiles.com",
+  "support": "https://lottiefiles.com/mcp"
+}

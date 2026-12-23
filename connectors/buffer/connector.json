@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Buffer",
+  "description": "Plan, schedule and analyze social media posts in Buffer.",
+  "category": "social-media",
+  "url": "https://mcp.buffer.com/mcp",
+  "homepage": "https://buffer.com",
+  "support": "https://developers.buffer.com/guides/integrations/mcp.html"
+}

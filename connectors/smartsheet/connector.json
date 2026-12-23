@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Smartsheet",
+  "description": "Read, create and update Smartsheet sheets, rows and reports.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.smartsheet.com",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Smartsheet API access token",
+      "helpUrl": "https://help.smartsheet.com/articles/2482389-generate-API-key"
+    }
+  ],
+  "homepage": "https://www.smartsheet.com",
+  "support": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server"
+}

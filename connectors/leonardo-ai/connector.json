@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Leonardo.Ai",
+  "description": "Generate images with Leonardo.Ai models.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.leonardo.ai/v2/mcp",
+  "homepage": "https://leonardo.ai",
+  "support": "https://docs.leonardo.ai/docs/connect-to-leonardoai-mcp"
+}

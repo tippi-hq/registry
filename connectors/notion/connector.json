@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Notion",
+  "description": "Search, read and edit Notion pages and databases.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.notion.com/mcp",
+  "homepage": "https://www.notion.com",
+  "support": "https://developers.notion.com/docs/mcp"
+}

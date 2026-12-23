@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Upwork",
+  "description": "Find and hire freelancers and manage your work on Upwork.",
+  "category": "hr-and-recruiting",
+  "url": "https://mcp.upwork.com/mcp",
+  "homepage": "https://www.upwork.com",
+  "support": "https://www.upwork.com/ai/mcp"
+}

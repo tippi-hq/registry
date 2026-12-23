@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Product Hunt",
+  "description": "Discover and compare apps and AI tools, and manage your Product Hunt launches.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.producthunt.com/mcp",
+  "homepage": "https://www.producthunt.com",
+  "support": "https://www.producthunt.com/mcp/install"
+}

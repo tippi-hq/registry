@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "BILL",
+  "description": "Look up bills, invoices, vendors and payments in your BILL account.",
+  "category": "finance-and-accounting",
+  "url": "https://gateway.prod.bill.com/ai-mcp-server/v1",
+  "homepage": "https://www.bill.com",
+  "support": "https://developer.bill.com/docs/bill-mcp-server"
+}

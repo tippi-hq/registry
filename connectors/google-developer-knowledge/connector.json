@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Google Developer Knowledge",
+  "description": "Search and read Google's developer documentation for Android, Firebase, Google Cloud and more.",
+  "category": "developer-tools-and-devops",
+  "url": "https://developerknowledge.googleapis.com/mcp",
+  "headers": {
+    "X-Goog-Api-Key": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Google Cloud API key",
+      "helpUrl": "https://console.cloud.google.com/apis/credentials"
+    }
+  ],
+  "homepage": "https://developers.google.com/knowledge",
+  "support": "https://developers.google.com/knowledge/mcp"
+}

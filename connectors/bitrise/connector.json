@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Bitrise",
+  "description": "Manage Bitrise apps, start and inspect builds, and read build logs.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.bitrise.io",
+  "homepage": "https://bitrise.io",
+  "support": "https://docs.bitrise.io/en/bitrise-platform/ai/bitrise-mcp.html"
+}
