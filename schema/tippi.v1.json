@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/tippi-hq/registry/schema/tippi.v1.json",
+  "title": "tippi Registry maintainer data (v1)",
+  "description": "connectors/<id>/tippi.json. Written by tippi maintainers only, never by contributors. Not published as a schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "official": {
+      "description": "Show the \"official\" badge: the tool's own company publishes this server.",
+      "type": "boolean"
+    }
+  }
+}

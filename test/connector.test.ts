@@ -1,0 +1,129 @@
+import assert from "node:assert/strict";
+import { describe, it } from "node:test";
+import schema from "../schema/connector.v1.json" with { type: "json" };
+import { CATEGORIES } from "../src/categories.ts";
+import { checkConnector } from "../src/validate.ts";
+import { HOSTED, LOCAL } from "./helpers.ts";
+
+function expectProblem(value: object, pattern: RegExp) {
+  const problems = checkConnector(value);
+  assert.ok(
+    problems.some((p) => pattern.test(p)),
+    `expected a problem matching ${pattern}, got: ${JSON.stringify(problems)}`,
+  );
+}
+
+describe("connector.json", () => {
+  it("category enum matches CATEGORIES", () => {
+    assert.deepEqual(schema.properties.category.enum, CATEGORIES.map((c) => c.id));
+  });
+
+  it("accepts valid hosted and local connectors", () => {
+    assert.deepEqual(checkConnector(HOSTED), []);
+    assert.deepEqual(checkConnector(LOCAL), []);
+    assert.deepEqual(
+      checkConnector({
+        ...HOSTED,
+        $schema: "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+        headers: { Authorization: "Bearer {inputs.token}" },
+        inputs: [{ id: "token", label: "Token", helpUrl: "https://example.com/keys", secret: true }],
+        homepage: "https://example.com",
+        support: "https://example.com/help",
+      }),
+      [],
+    );
+  });
+
+  it("requires name, description and category", () => {
+    expectProblem({ url: HOSTED.url, description: "x", category: "crm" }, /missing required field "name"/);
+  });
+
+  it("rejects unknown fields", () => {
+    expectProblem({ ...HOSTED, official: true }, /unknown field "official"/);
+  });
+
+  it("needs exactly one of url or package", () => {
+    const { url: _url, ...neither } = HOSTED;
+    expectProblem(neither, /needs either url .* or package/);
+    expectProblem({ ...HOSTED, package: "npm:x@1.0.0" }, /not both/);
+  });
+
+  it("limits the description to one line of 140 characters", () => {
+    expectProblem({ ...HOSTED, description: "x".repeat(141) }, /description/);
+    expectProblem({ ...HOSTED, description: "two\nlines" }, /description/);
+  });
+
+  it("rejects unknown categories", () => {
+    expectProblem({ ...HOSTED, category: "search" }, /category must be one of/);
+  });
+
+  it("requires HTTPS URLs", () => {
+    expectProblem({ ...HOSTED, url: "http://mcp.example.com/mcp" }, /url must be an https:\/\/ URL/);
+    expectProblem({ ...HOSTED, homepage: "http://example.com" }, /homepage must be an https:\/\/ URL/);
+    expectProblem({ ...HOSTED, support: "mailto:help@example.com" }, /support must be an https:\/\/ URL/);
+  });
+
+  it("accepts only exact package versions", () => {
+    for (const ok of [
+      "npm:plain-name@0.0.88",
+      "npm:@scope/name@1.2.3-beta.1",
+      "pypi:mcp-server-example@1.4",
+      "pypi:example@2.0.0rc1",
+      `oci:ghcr.io/org/image@sha256:${"a".repeat(64)}`,
+      `oci:mcp/brave-search@sha256:${"b".repeat(64)}`,
+    ]) {
+      const { env: _e, inputs: _i, ...rest } = LOCAL;
+      assert.deepEqual(checkConnector({ ...rest, package: ok }), [], ok);
+    }
+    for (const bad of [
+      "npm:@scope/name@latest",
+      "npm:@scope/name@^1.2.3",
+      "npm:@scope/name",
+      "pypi:example@>=1.0",
+      "oci:ghcr.io/org/image:1.2.3",
+      "oci:ghcr.io/org/image:latest",
+      "cargo:thing@1.0.0",
+    ]) {
+      expectProblem({ ...LOCAL, package: bad }, /package must be npm:/);
+    }
+  });
+
+  it("keeps headers for hosted servers and args/env for local ones", () => {
+    expectProblem({ ...LOCAL, headers: { "X-Key": "{inputs.apiKey}" } }, /headers are for hosted servers only/);
+    expectProblem({ ...HOSTED, env: { A: "b" } }, /env is for local servers only/);
+    expectProblem({ ...HOSTED, args: ["--x"] }, /args is for local servers only/);
+  });
+
+  it("checks placeholders against inputs", () => {
+    expectProblem({ ...LOCAL, env: { EXAMPLE_KEY: "{inputs.missing}" } }, /no input has id "missing"/);
+    expectProblem({ ...LOCAL, env: { OTHER: "value" } }, /"apiKey" is never used/);
+    expectProblem({ ...LOCAL, env: { EXAMPLE_KEY: "{inputs.apiKey}", B: "{ inputs.apiKey }" } }, /malformed placeholder/);
+    expectProblem(
+      { ...LOCAL, inputs: [...LOCAL.inputs, { id: "apiKey", label: "Again" }] },
+      /id "apiKey" is used more than once/,
+    );
+  });
+
+  it("rejects placeholders outside headers, env and args", () => {
+    expectProblem({ ...HOSTED, url: "https://{inputs.sub}.example.com/mcp" }, /url/);
+    expectProblem({ ...HOSTED, name: "{inputs.apiKey}" }, /name can't use \{inputs/);
+  });
+
+  it("doesn't mistake URL paths for secrets", () => {
+    assert.deepEqual(
+      checkConnector({ ...LOCAL, env: { EXAMPLE_KEY: "{inputs.apiKey}/wp-json/mcp/mcp-adapter-default-server" } }),
+      [],
+    );
+  });
+
+  it("rejects secrets", () => {
+    expectProblem({ ...LOCAL, env: { EXAMPLE_KEY: "{inputs.apiKey}", GH: `ghp_${"a".repeat(36)}` } }, /GitHub token/);
+    expectProblem(
+      { ...HOSTED, headers: { Authorization: "Bearer abcdefghijklmnopqrstuvwxyz0123456789ABCD" } },
+      /hard-coded secret/,
+    );
+    expectProblem({ ...LOCAL, env: { EXAMPLE_KEY: "{inputs.apiKey}", HEX: "0123456789abcdef0123456789abcdef" } }, /hard-coded secret/);
+    expectProblem({ ...HOSTED, url: "https://mcp.example.com/mcp?api_key=abc" }, /credentials in the query string/);
+    expectProblem({ ...HOSTED, description: "Uses key sk-abcdefghijklmnopqrstuvwxyz1234" }, /API key/);
+  });
+});
