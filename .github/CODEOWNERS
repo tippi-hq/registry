@@ -1,0 +1,8 @@
+# TODO: replace @tippi-hq/TODO-maintainers with the real maintainers team.
+# Everything needs a maintainer review; tippi.json and the tooling especially.
+*                          @tippi-hq/TODO-maintainers
+/connectors/*/tippi.json   @tippi-hq/TODO-maintainers
+/schema/                   @tippi-hq/TODO-maintainers
+/src/                      @tippi-hq/TODO-maintainers
+/scripts/                  @tippi-hq/TODO-maintainers
+/.github/                  @tippi-hq/TODO-maintainers
