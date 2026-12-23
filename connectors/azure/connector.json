@@ -1,0 +1,13 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Azure",
+  "description": "Manage Azure resources such as storage, databases, Key Vault and monitoring using your Azure sign-in.",
+  "category": "developer-tools-and-devops",
+  "package": "npm:@azure/mcp@3.0.3",
+  "args": [
+    "server",
+    "start"
+  ],
+  "homepage": "https://azure.microsoft.com",
+  "support": "https://github.com/microsoft/mcp/issues"
+}

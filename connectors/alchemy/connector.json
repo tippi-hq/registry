@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Alchemy",
+  "description": "Query blockchain data across 100+ chains, including token prices, NFTs, transfers and transactions.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.alchemy.com/mcp",
+  "homepage": "https://www.alchemy.com",
+  "support": "https://www.alchemy.com/docs/alchemy-mcp-server"
+}

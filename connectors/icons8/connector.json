@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Icons8",
+  "description": "Search and download Icons8 icons and illustrations as SVG, PNG or animations.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.icons8.com/mcp/",
+  "homepage": "https://icons8.com",
+  "support": "https://icons8.com/mcp"
+}

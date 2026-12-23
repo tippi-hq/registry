@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Dagster",
+  "description": "View and launch Dagster+ runs and assets, and check pipeline status.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.agent.dagster.cloud/mcp",
+  "homepage": "https://dagster.io",
+  "support": "https://docs.dagster.io/guides/labs/dagster-mcp"
+}

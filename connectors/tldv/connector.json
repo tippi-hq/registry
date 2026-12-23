@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "tl;dv",
+  "description": "Search tl;dv meetings and read their transcripts, notes and highlights.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.tldv.io/mcp",
+  "homepage": "https://tldv.io",
+  "support": "https://tldv.notion.site/tl-dv-MCP-Official-Documentation-330cce15f3ba80638f5ac0253e3b8fd4"
+}

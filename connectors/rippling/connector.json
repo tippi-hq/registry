@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Rippling",
+  "description": "Work with Rippling employee, HR, IT and spend data using your own Rippling permissions.",
+  "category": "hr-and-recruiting",
+  "url": "https://mcp.rippling.com/mcp",
+  "homepage": "https://www.rippling.com",
+  "support": "https://developer.rippling.com/documentation/rippling-platform/rippling-mcp/overview"
+}

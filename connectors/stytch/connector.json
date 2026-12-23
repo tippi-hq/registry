@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Stytch",
+  "description": "Manage Stytch projects, API keys, redirect URLs and authentication settings.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.stytch.dev/mcp",
+  "homepage": "https://stytch.com",
+  "support": "https://stytch.com/docs/workspace-management/stytch-mcp"
+}

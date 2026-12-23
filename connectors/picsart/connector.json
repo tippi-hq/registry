@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Picsart",
+  "description": "Generate and edit images, video and audio with Picsart's AI models.",
+  "category": "design-and-creative-tools",
+  "url": "https://api.picsart.com/gen-ai/mcp",
+  "homepage": "https://picsart.com",
+  "support": "https://picsart.com/gen-ai-mcp/"
+}

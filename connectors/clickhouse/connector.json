@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "ClickHouse",
+  "description": "Query ClickHouse Cloud services and explore schemas, backups and billing.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.clickhouse.cloud/mcp",
+  "homepage": "https://clickhouse.com",
+  "support": "https://clickhouse.com/docs/products/cloud/features/ai-ml/mcp/remote-mcp"
+}

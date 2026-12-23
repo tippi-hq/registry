@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "DevCycle",
+  "description": "Create, update and inspect DevCycle feature flags, variables and environments.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.devcycle.com/mcp",
+  "homepage": "https://www.devcycle.com",
+  "support": "https://docs.devcycle.com/cli-mcp/mcp-getting-started"
+}

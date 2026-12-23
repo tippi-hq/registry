@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Terraform",
+  "description": "Look up Terraform providers, modules and policies in the public Terraform Registry.",
+  "category": "developer-tools-and-devops",
+  "package": "oci:docker.io/hashicorp/terraform-mcp-server@sha256:11dd418bba6003dd5777e9d0979b68de59929a155b355f338f407947e00e9d80",
+  "homepage": "https://developer.hashicorp.com/terraform",
+  "support": "https://github.com/hashicorp/terraform-mcp-server/issues"
+}

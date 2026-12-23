@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Teamwork.com",
+  "description": "Manage Teamwork.com projects, tasks, time and people.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.ai.teamwork.com",
+  "homepage": "https://www.teamwork.com",
+  "support": "https://support.teamwork.com/projects/TeamworkAI/use-ai-assistants-teamwork-mcp"
+}

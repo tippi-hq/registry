@@ -1,0 +1,26 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Qdrant",
+  "description": "Store and semantically search information in a Qdrant vector database collection.",
+  "category": "ai-and-machine-learning",
+  "package": "pypi:mcp-server-qdrant@0.8.1",
+  "env": {
+    "QDRANT_URL": "{inputs.qdrantUrl}",
+    "QDRANT_API_KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "qdrantUrl",
+      "label": "Qdrant cluster URL (with port)",
+      "helpUrl": "https://cloud.qdrant.io/",
+      "secret": false
+    },
+    {
+      "id": "apiKey",
+      "label": "Qdrant API key",
+      "helpUrl": "https://qdrant.tech/documentation/cloud/authentication/"
+    }
+  ],
+  "homepage": "https://qdrant.tech",
+  "support": "https://github.com/qdrant/mcp-server-qdrant/issues"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "ActiveCampaign",
+  "description": "Work with ActiveCampaign contacts, campaigns and customer data.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.app-us1.com/mcp",
+  "homepage": "https://www.activecampaign.com",
+  "support": "https://developers.activecampaign.com/page/mcp"
+}

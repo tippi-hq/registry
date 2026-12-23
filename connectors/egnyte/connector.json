@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Egnyte",
+  "description": "Search, read, upload and manage files in your Egnyte account.",
+  "category": "document-and-file-management",
+  "url": "https://mcp-server.egnyte.com/mcp",
+  "homepage": "https://www.egnyte.com",
+  "support": "https://developers.egnyte.com/docs/read/Remote_MCP_Server"
+}

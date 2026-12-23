@@ -1,0 +1,12 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Playwright",
+  "description": "Drive a web browser with Playwright: open pages, click, fill forms and take screenshots.",
+  "category": "developer-tools-and-devops",
+  "package": "npm:@playwright/mcp@0.0.88",
+  "args": [
+    "--headless"
+  ],
+  "homepage": "https://playwright.dev",
+  "support": "https://github.com/microsoft/playwright-mcp/issues"
+}

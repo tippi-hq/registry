@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Whimsical",
+  "description": "Search, read, create and edit Whimsical boards and docs, including flowcharts, mind maps and wireframes.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.whimsical.com/mcp",
+  "homepage": "https://whimsical.com",
+  "support": "https://whimsical.com/learn/integrations/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Twilio Docs",
+  "description": "Search Twilio API documentation and look up endpoint parameters and response schemas.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.twilio.com/docs",
+  "homepage": "https://www.twilio.com",
+  "support": "https://www.twilio.com/docs/ai/mcp"
+}

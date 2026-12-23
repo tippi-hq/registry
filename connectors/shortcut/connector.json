@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Shortcut",
+  "description": "Find, create and update Shortcut stories, epics and docs.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.shortcut.com/mcp",
+  "homepage": "https://www.shortcut.com",
+  "support": "https://www.shortcut.com/help/integrations/mcp-server/"
+}

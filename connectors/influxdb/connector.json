@@ -1,0 +1,32 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "InfluxDB",
+  "description": "Query time series data, and manage databases and tokens in InfluxDB 3.",
+  "category": "data-and-analytics",
+  "package": "npm:@influxdata/influxdb3-mcp-server@2.1.0",
+  "env": {
+    "INFLUX_DB_PRODUCT_TYPE": "{inputs.productType}",
+    "INFLUX_DB_INSTANCE_URL": "{inputs.instanceUrl}",
+    "INFLUX_DB_TOKEN": "{inputs.token}"
+  },
+  "inputs": [
+    {
+      "id": "productType",
+      "label": "Product: core, enterprise or cloud-serverless",
+      "helpUrl": "https://github.com/influxdata/influxdb3_mcp_server#readme",
+      "secret": false
+    },
+    {
+      "id": "instanceUrl",
+      "label": "InfluxDB URL, e.g. http://localhost:8181",
+      "secret": false
+    },
+    {
+      "id": "token",
+      "label": "InfluxDB token",
+      "helpUrl": "https://docs.influxdata.com/influxdb3/core/admin/mcp-server/"
+    }
+  ],
+  "homepage": "https://www.influxdata.com",
+  "support": "https://github.com/influxdata/influxdb3_mcp_server/issues"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "NVIDIA CUDA Docs",
+  "description": "Search NVIDIA CUDA documentation and code samples.",
+  "category": "developer-tools-and-devops",
+  "url": "https://api.copilot.nsight.ngc.nvidia.com/mcp/cuda-docs",
+  "homepage": "https://developer.nvidia.com/cuda",
+  "support": "https://developer.nvidia.com/nsight-ai"
+}

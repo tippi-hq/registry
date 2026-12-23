@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "ngrok",
+  "description": "Manage ngrok endpoints, domains and traffic policies.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.ngrok.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "ngrok access token",
+      "helpUrl": "https://dashboard.ngrok.com/access-tokens/new"
+    }
+  ],
+  "homepage": "https://ngrok.com",
+  "support": "https://ngrok.com/docs/mcp-server"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Tavily",
+  "description": "Search the web and extract, crawl and map web pages with Tavily.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.tavily.com/mcp/",
+  "homepage": "https://www.tavily.com",
+  "support": "https://docs.tavily.com/documentation/mcp"
+}

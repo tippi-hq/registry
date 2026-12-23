@@ -1,0 +1,8 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "MariaDB Docs",
+  "description": "Search and read the MariaDB documentation and release notes.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mariadb.com/docs/~gitbook/mcp",
+  "homepage": "https://mariadb.com"
+}

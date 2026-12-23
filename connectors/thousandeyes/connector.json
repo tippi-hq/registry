@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "ThousandEyes",
+  "description": "Check network outages, alerts, events and test results in ThousandEyes.",
+  "category": "developer-tools-and-devops",
+  "url": "https://api.thousandeyes.com/mcp",
+  "homepage": "https://www.thousandeyes.com",
+  "support": "https://docs.thousandeyes.com/product-documentation/integration-guides/thousandeyes-mcp-server"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "GoCardless",
+  "description": "Manage GoCardless payments, mandates, subscriptions, refunds and payouts.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.gocardless.com/mcp",
+  "homepage": "https://gocardless.com",
+  "support": "https://docs.gocardless.com/docs/developer-resources/mcp"
+}

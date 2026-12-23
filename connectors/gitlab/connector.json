@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "GitLab",
+  "description": "Work with GitLab projects, issues, merge requests and pipelines.",
+  "category": "developer-tools-and-devops",
+  "url": "https://gitlab.com/api/v4/mcp",
+  "homepage": "https://about.gitlab.com",
+  "support": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/"
+}

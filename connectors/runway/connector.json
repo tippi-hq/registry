@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Runway",
+  "description": "Generate and edit images and video with Runway.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.runwayml.com/mcp",
+  "homepage": "https://runway.com",
+  "support": "https://runwayml.com/mcp"
+}

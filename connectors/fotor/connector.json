@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Fotor",
+  "description": "Create and edit images, videos and audio with Fotor's AI tools.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.fotor.com/mcp",
+  "homepage": "https://www.fotor.com",
+  "support": "https://www.fotor.com/mcp/"
+}

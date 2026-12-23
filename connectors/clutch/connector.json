@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Clutch",
+  "description": "Search and compare B2B service providers using verified client reviews on Clutch.",
+  "category": "data-and-analytics",
+  "url": "https://bot.clutch.co/mcp",
+  "homepage": "https://clutch.co",
+  "support": "https://clutch.co/about-mcp"
+}

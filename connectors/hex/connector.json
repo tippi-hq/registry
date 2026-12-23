@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Hex",
+  "description": "Search Hex projects and ask questions of your data in Hex.",
+  "category": "data-and-analytics",
+  "url": "https://app.hex.tech/mcp",
+  "homepage": "https://hex.tech",
+  "support": "https://learn.hex.tech/docs/administration/mcp-server"
+}

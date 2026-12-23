@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Ramp",
+  "description": "Review Ramp transactions, cards, bills, reimbursements and company spend.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.ramp.com/mcp",
+  "homepage": "https://ramp.com",
+  "support": "https://agents.ramp.com/docs/mcp/overview"
+}

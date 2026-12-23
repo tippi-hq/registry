@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Instantly",
+  "description": "Manage Instantly campaigns, leads, sender accounts and replies, and view deliverability analytics.",
+  "category": "sales-and-customer-support",
+  "url": "https://mcp.instantly.ai",
+  "homepage": "https://instantly.ai",
+  "support": "https://developer.instantly.ai/mcp/introduction"
+}

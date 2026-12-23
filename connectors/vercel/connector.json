@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Vercel",
+  "description": "Search Vercel docs, and manage projects and deployments and read their logs.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.vercel.com",
+  "homepage": "https://vercel.com",
+  "support": "https://vercel.com/docs/mcp/vercel-mcp"
+}

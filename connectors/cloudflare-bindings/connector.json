@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Cloudflare Workers Bindings",
+  "description": "List and manage Workers, KV namespaces, R2 buckets, D1 databases and Hyperdrive configs in your Cloudflare account.",
+  "category": "developer-tools-and-devops",
+  "url": "https://bindings.mcp.cloudflare.com/mcp",
+  "homepage": "https://developers.cloudflare.com/workers/",
+  "support": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Shopify Dev MCP",
+  "description": "Search Shopify developer docs and API schemas, and validate GraphQL, Liquid and UI extension code.",
+  "category": "developer-tools-and-devops",
+  "package": "npm:@shopify/dev-mcp@1.19.8",
+  "homepage": "https://shopify.dev",
+  "support": "https://shopify.dev/docs/apps/build/devmcp"
+}

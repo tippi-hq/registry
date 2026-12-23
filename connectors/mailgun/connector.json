@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Mailgun",
+  "description": "Send email and manage Mailgun domains, logs, templates, suppressions and analytics.",
+  "category": "collaboration-and-communication",
+  "package": "npm:@mailgun/mcp-server@2.5.0",
+  "env": {
+    "MAILGUN_API_KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Mailgun API key",
+      "helpUrl": "https://app.mailgun.com/settings/api_security"
+    }
+  ],
+  "homepage": "https://www.mailgun.com",
+  "support": "https://github.com/mailgun/mailgun-mcp-server/issues"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Deel",
+  "description": "Work with Deel contracts, people, time off and payroll, and estimate global employment costs.",
+  "category": "hr-and-recruiting",
+  "url": "https://api.letsdeel.com/mcp",
+  "homepage": "https://www.deel.com",
+  "support": "https://developer.deel.com/mcp"
+}

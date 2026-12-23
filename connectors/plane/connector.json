@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Plane",
+  "description": "Read, create and update Plane work items, projects and cycles.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.plane.so/http/mcp",
+  "homepage": "https://plane.so",
+  "support": "https://docs.plane.so/ai/mcp-server"
+}

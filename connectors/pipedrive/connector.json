@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Pipedrive",
+  "description": "Search, create and update Pipedrive deals, people, organizations, leads and activities.",
+  "category": "crm",
+  "url": "https://mcp.pipedrive.ai/mcp",
+  "homepage": "https://www.pipedrive.com",
+  "support": "https://www.pipedrive.com/en/features/mcp-server"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Mem",
+  "description": "Search, read and edit your Mem notes and collections.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.mem.ai/mcp",
+  "homepage": "https://mem.ai",
+  "support": "https://docs.mem.ai/mcp/overview"
+}

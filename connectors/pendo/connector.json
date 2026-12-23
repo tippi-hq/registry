@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Pendo",
+  "description": "Query Pendo product usage, pages, features, guides and visitor analytics.",
+  "category": "data-and-analytics",
+  "url": "https://app.pendo.io/mcp/v0/shttp",
+  "homepage": "https://www.pendo.io",
+  "support": "https://support.pendo.io/hc/en-us/articles/41102236924955"
+}

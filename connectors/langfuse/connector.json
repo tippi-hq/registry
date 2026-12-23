@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Langfuse",
+  "description": "Work with Langfuse traces, prompts, datasets, scores and evaluations.",
+  "category": "ai-and-machine-learning",
+  "url": "https://cloud.langfuse.com/api/public/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.secretKey}"
+  },
+  "inputs": [
+    {
+      "id": "secretKey",
+      "label": "Langfuse Cloud (EU) secret key",
+      "helpUrl": "https://cloud.langfuse.com"
+    }
+  ],
+  "homepage": "https://langfuse.com",
+  "support": "https://langfuse.com/docs/api-and-data-platform/features/mcp-server"
+}

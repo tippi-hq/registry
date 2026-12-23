@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Dovetail",
+  "description": "Search and read Dovetail projects, docs, highlights and customer insights.",
+  "category": "data-and-analytics",
+  "url": "https://dovetail.com/api/mcp",
+  "homepage": "https://dovetail.com",
+  "support": "https://developers.dovetail.com/docs/mcp"
+}

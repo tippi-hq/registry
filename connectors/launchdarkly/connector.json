@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "LaunchDarkly",
+  "description": "Create, update and roll out LaunchDarkly feature flags, and manage AI configs.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.launchdarkly.com/mcp",
+  "homepage": "https://launchdarkly.com",
+  "support": "https://launchdarkly.com/docs/home/getting-started/mcp-hosted"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Sonatype Guide",
+  "description": "Check open source package versions for vulnerabilities and get safer upgrade advice.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.guide.sonatype.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Sonatype Guide API token",
+      "helpUrl": "https://guide.sonatype.com/settings/tokens"
+    }
+  ],
+  "homepage": "https://guide.sonatype.com",
+  "support": "https://github.com/sonatype/dependency-management-mcp-server/issues"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Pydantic Logfire",
+  "description": "Query Logfire traces, logs and metrics to debug your applications.",
+  "category": "developer-tools-and-devops",
+  "url": "https://logfire-us.pydantic.dev/mcp",
+  "homepage": "https://pydantic.dev/logfire",
+  "support": "https://logfire.pydantic.dev/docs/how-to-guides/mcp-server/"
+}

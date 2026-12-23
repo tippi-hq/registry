@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "lemlist",
+  "description": "Manage lemlist campaigns, leads and sequences, and find new prospects.",
+  "category": "sales-and-customer-support",
+  "url": "https://app.lemlist.com/mcp",
+  "homepage": "https://www.lemlist.com",
+  "support": "https://developer.lemlist.com/mcp/setup"
+}

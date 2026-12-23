@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Whop",
+  "description": "Manage your Whop products, payments, members and courses.",
+  "category": "e-commerce",
+  "url": "https://mcp.whop.com/mcp",
+  "homepage": "https://whop.com",
+  "support": "https://docs.whop.com/developer/guides/ai_and_mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Ashby",
+  "description": "Search candidates, jobs and applications in Ashby, and move stages or add notes.",
+  "category": "hr-and-recruiting",
+  "url": "https://mcp.ashbyhq.com/mcp/v1",
+  "homepage": "https://www.ashbyhq.com",
+  "support": "https://docs.ashbyhq.com/ashby-mcp-server-beta"
+}

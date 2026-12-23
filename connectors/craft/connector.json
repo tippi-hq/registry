@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Craft",
+  "description": "Search, read and edit documents in your Craft space.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.craft.do/my/mcp",
+  "homepage": "https://www.craft.do",
+  "support": "https://www.craft.do/imagine/guide/mcp/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Paddle",
+  "description": "Manage Paddle Billing products, prices, subscriptions, transactions and revenue reports.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.paddle.com/mcp",
+  "homepage": "https://www.paddle.com",
+  "support": "https://mcp.paddle.com/"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Canva",
+  "description": "Create, search, edit and export Canva designs and assets.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.canva.com/mcp",
+  "homepage": "https://www.canva.com",
+  "support": "https://www.canva.com/help/mcp-agent-setup/"
+}

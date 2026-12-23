@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Mux",
+  "description": "Manage Mux video assets, live streams and data, and search the Mux docs.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.mux.com",
+  "homepage": "https://www.mux.com",
+  "support": "https://www.mux.com/docs/integrations/mcp-server"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Bright Data",
+  "description": "Search the web and scrape pages, including sites that block automated access.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.brightdata.com/mcp",
+  "homepage": "https://brightdata.com",
+  "support": "https://docs.brightdata.com/ai/mcp-server/remote/quickstart"
+}

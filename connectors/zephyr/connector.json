@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Zephyr",
+  "description": "Read and manage Zephyr test cases, test cycles and executions in Jira.",
+  "category": "developer-tools-and-devops",
+  "url": "https://zephyr.mcp.smartbear.com/mcp",
+  "homepage": "https://smartbear.com/product/zephyr/",
+  "support": "https://developer.smartbear.com/smartbear-mcp/docs/remote-mcp-servers"
+}

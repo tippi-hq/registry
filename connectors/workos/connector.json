@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "WorkOS",
+  "description": "Manage WorkOS organizations, users, SSO, Directory Sync and AuthKit settings.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.workos.com/mcp",
+  "homepage": "https://workos.com",
+  "support": "https://workos.com/docs/mcp"
+}

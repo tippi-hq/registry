@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Common Room",
+  "description": "Research accounts and contacts and find buyer signals in Common Room.",
+  "category": "sales-and-customer-support",
+  "url": "https://mcp.commonroom.io/mcp",
+  "homepage": "https://www.commonroom.io",
+  "support": "https://www.commonroom.io/docs/using-common-room/mcp-server/"
+}

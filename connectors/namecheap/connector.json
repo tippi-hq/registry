@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Namecheap",
+  "description": "Check, register and manage Namecheap domains, DNS records and nameservers.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.namecheap.com/mcp",
+  "homepage": "https://www.namecheap.com",
+  "support": "https://www.namecheap.com/support/knowledgebase/article.aspx/10824/34/namecheap-mcp-tools-reference/"
+}

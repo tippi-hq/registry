@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Granola",
+  "description": "Search and read your Granola meeting notes and transcripts.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.granola.ai/mcp",
+  "homepage": "https://www.granola.ai",
+  "support": "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Framer",
+  "description": "Design, build and update Framer websites, pages and CMS content.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.framer.com/mcp",
+  "homepage": "https://www.framer.com",
+  "support": "https://www.framer.com/mcp"
+}

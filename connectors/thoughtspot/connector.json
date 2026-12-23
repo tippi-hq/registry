@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "ThoughtSpot",
+  "description": "Ask questions of your ThoughtSpot data and get answers, charts and insights.",
+  "category": "data-and-analytics",
+  "url": "https://agent.thoughtspot.app/mcp",
+  "homepage": "https://www.thoughtspot.com",
+  "support": "https://developers.thoughtspot.com/docs/mcp-integration"
+}

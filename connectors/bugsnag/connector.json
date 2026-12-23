@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "BugSnag",
+  "description": "Find, inspect and triage errors and crashes in your BugSnag projects.",
+  "category": "developer-tools-and-devops",
+  "url": "https://bugsnag.mcp.smartbear.com/mcp",
+  "homepage": "https://www.bugsnag.com",
+  "support": "https://developer.smartbear.com/smartbear-mcp/docs/remote-mcp-servers"
+}

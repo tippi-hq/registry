@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "AccuWeather",
+  "description": "Get current conditions and forecasts for any location from AccuWeather.",
+  "category": "data-and-analytics",
+  "url": "https://dataservice.accuweather.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "AccuWeather API key",
+      "helpUrl": "https://developer.accuweather.com/documentation/weather-mcp-authentication"
+    }
+  ],
+  "homepage": "https://developer.accuweather.com",
+  "support": "https://developer.accuweather.com/documentation/weather-mcp-server"
+}

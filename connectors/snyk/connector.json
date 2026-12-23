@@ -1,0 +1,14 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Snyk",
+  "description": "Scan your code, open-source dependencies, containers and IaC for vulnerabilities with Snyk.",
+  "category": "developer-tools-and-devops",
+  "package": "npm:snyk@1.1310.0",
+  "args": [
+    "mcp",
+    "-t",
+    "stdio"
+  ],
+  "homepage": "https://snyk.io",
+  "support": "https://docs.snyk.io/agent-security/agentic-security-with-snyk-studio"
+}

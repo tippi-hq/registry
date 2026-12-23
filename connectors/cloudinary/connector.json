@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Cloudinary",
+  "description": "Upload, search, organize and transform images, videos and files in Cloudinary.",
+  "category": "document-and-file-management",
+  "url": "https://asset-management.mcp.cloudinary.com/mcp",
+  "homepage": "https://cloudinary.com",
+  "support": "https://cloudinary.com/documentation/cloudinary_llm_mcp"
+}

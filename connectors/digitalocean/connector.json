@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "DigitalOcean",
+  "description": "Deploy and manage DigitalOcean apps, Droplets, databases, Kubernetes clusters and more.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.digitalocean.com/mcp",
+  "homepage": "https://www.digitalocean.com",
+  "support": "https://docs.digitalocean.com/reference/mcp/configure-mcp/"
+}

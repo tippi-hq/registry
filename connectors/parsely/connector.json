@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Parse.ly",
+  "description": "Query Parse.ly content analytics: top posts, referrers, campaigns and real-time data.",
+  "category": "data-and-analytics",
+  "url": "https://dash.parsely.com/mcp",
+  "homepage": "https://www.parse.ly",
+  "support": "https://docs.parse.ly/mcp-server/"
+}

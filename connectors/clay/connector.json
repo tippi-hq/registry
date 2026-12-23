@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Clay",
+  "description": "Find and enrich contacts and companies with Clay data.",
+  "category": "sales-and-customer-support",
+  "url": "https://api.clay.com/v3/mcp",
+  "homepage": "https://www.clay.com",
+  "support": "https://university.clay.com/docs/connect-to-clay-mcp"
+}

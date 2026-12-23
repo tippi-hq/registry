@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "New Relic",
+  "description": "Query New Relic metrics, logs, traces, alerts and entities to investigate issues.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.newrelic.com/mcp",
+  "homepage": "https://newrelic.com",
+  "support": "https://docs.newrelic.com/docs/agentic-ai/mcp/overview/"
+}

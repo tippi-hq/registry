@@ -1,0 +1,13 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Chrome DevTools",
+  "description": "Control and inspect Chrome: open pages, check console logs and network requests, and record performance traces.",
+  "category": "developer-tools-and-devops",
+  "package": "npm:chrome-devtools-mcp@1.17.0",
+  "args": [
+    "--headless",
+    "--isolated"
+  ],
+  "homepage": "https://developer.chrome.com/docs/devtools",
+  "support": "https://github.com/ChromeDevTools/chrome-devtools-mcp/issues"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Evernote",
+  "description": "Search, read and edit Evernote notes, attachments and tasks.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.evernote.com/mcp",
+  "homepage": "https://evernote.com",
+  "support": "https://dev.evernote.com/mcp"
+}

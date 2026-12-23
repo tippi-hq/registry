@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "HyperFrames",
+  "description": "Edit videos in chat with HeyGen HyperFrames: cuts, captions and motion effects, rendered to MP4.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.heygen.com/mcp/hyperframes/",
+  "homepage": "https://hyperframes.heygen.com",
+  "support": "https://hyperframes.heygen.com/guides/mcp"
+}

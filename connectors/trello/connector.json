@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Trello",
+  "description": "Read, create and update Trello boards, lists, cards and checklists.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.trello.com/v1",
+  "homepage": "https://trello.com",
+  "support": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+}

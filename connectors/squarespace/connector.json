@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Squarespace",
+  "description": "Check domain availability, and manage Squarespace store products, contacts and orders.",
+  "category": "e-commerce",
+  "url": "https://mcp.squarespace.com/mcp",
+  "homepage": "https://www.squarespace.com",
+  "support": "https://developers.squarespace.com/mcp/overview"
+}

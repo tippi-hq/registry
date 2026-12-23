@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "SE Ranking",
+  "description": "Research keywords, backlinks and competitors, and track search rankings in SE Ranking.",
+  "category": "marketing-and-social-media",
+  "url": "https://api.seranking.com/mcp",
+  "homepage": "https://seranking.com",
+  "support": "https://seranking.com/api/integrations/mcp/"
+}

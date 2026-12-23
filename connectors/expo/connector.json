@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Expo",
+  "description": "Run and inspect EAS builds and workflows, submit to app stores, and search Expo docs.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.expo.dev/mcp",
+  "homepage": "https://expo.dev",
+  "support": "https://docs.expo.dev/eas/ai/mcp/"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Mapbox",
+  "description": "Geocode places, search points of interest, get directions and render maps with Mapbox.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.mapbox.com/mcp",
+  "homepage": "https://www.mapbox.com",
+  "support": "https://github.com/mapbox/mcp-server/issues"
+}

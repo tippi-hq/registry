@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Weglot",
+  "description": "Manage your website's languages and translations in Weglot.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.weglot.com",
+  "homepage": "https://www.weglot.com",
+  "support": "https://developers.weglot.com/frameworks-and-ai/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Monte Carlo",
+  "description": "Investigate data quality alerts, lineage and monitors in Monte Carlo.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.getmontecarlo.com/mcp",
+  "homepage": "https://montecarlo.ai",
+  "support": "https://docs.getmontecarlo.com/docs/mcp-server"
+}

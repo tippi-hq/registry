@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Spaceship",
+  "description": "Search, register and manage Spaceship domains, DNS records and contacts.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.spaceship.com/mcp",
+  "homepage": "https://www.spaceship.com",
+  "support": "https://www.spaceship.com/knowledgebase/spaceship-mcp/"
+}

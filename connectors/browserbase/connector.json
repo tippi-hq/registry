@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Browserbase",
+  "description": "Control a cloud browser to open pages, click, fill in forms and extract data.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.browserbase.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Browserbase API key",
+      "helpUrl": "https://www.browserbase.com/overview"
+    }
+  ],
+  "homepage": "https://www.browserbase.com",
+  "support": "https://docs.browserbase.com/integrations/mcp/setup"
+}

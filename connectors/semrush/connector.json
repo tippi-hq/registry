@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Semrush",
+  "description": "Research keywords, domains, backlinks and traffic with Semrush SEO data.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.semrush.com/v2/mcp",
+  "homepage": "https://www.semrush.com",
+  "support": "https://developer.semrush.com/api/basics/semrush-mcp/"
+}

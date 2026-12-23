@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Razorpay",
+  "description": "Create Razorpay payment links and orders, and look up payments, refunds and settlements.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.razorpay.com/mcp",
+  "homepage": "https://razorpay.com",
+  "support": "https://razorpay.com/docs/mcp-server/remote/"
+}

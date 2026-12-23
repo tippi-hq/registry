@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Mintlify",
+  "description": "Edit and publish Mintlify docs pages, navigation and settings.",
+  "category": "document-and-file-management",
+  "url": "https://mcp.mintlify.com",
+  "homepage": "https://www.mintlify.com",
+  "support": "https://www.mintlify.com/docs/ai/mintlify-mcp"
+}

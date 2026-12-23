@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Grafana",
+  "description": "Search dashboards, query data sources, and investigate alerts and incidents in Grafana Cloud.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.grafana.com/mcp",
+  "homepage": "https://grafana.com",
+  "support": "https://grafana.com/docs/grafana-cloud/ai-tools/mcp-servers/cloud-mcp/"
+}

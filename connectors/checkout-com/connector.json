@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Checkout.com",
+  "description": "Run payment operations on your Checkout.com account and search the Checkout.com docs.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.checkout.com",
+  "homepage": "https://www.checkout.com",
+  "support": "https://www.checkout.com/docs/developer-resources/checkout-com-mcp-server"
+}

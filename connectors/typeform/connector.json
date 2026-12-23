@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Typeform",
+  "description": "Build and edit Typeform forms, manage contacts and automations, and analyze responses.",
+  "category": "productivity-and-project-management",
+  "url": "https://api.typeform.com/mcp",
+  "homepage": "https://www.typeform.com",
+  "support": "https://www.typeform.com/developers/get-started/mcp/"
+}

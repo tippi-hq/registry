@@ -1,0 +1,26 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Arize Phoenix",
+  "description": "Explore traces, spans, prompts, datasets and experiments in Arize Phoenix.",
+  "category": "ai-and-machine-learning",
+  "package": "npm:@arizeai/phoenix-mcp@4.3.20",
+  "env": {
+    "PHOENIX_ENDPOINT": "{inputs.baseUrl}",
+    "PHOENIX_API_KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "baseUrl",
+      "label": "Phoenix URL",
+      "helpUrl": "https://app.phoenix.arize.com",
+      "secret": false
+    },
+    {
+      "id": "apiKey",
+      "label": "Phoenix API key",
+      "helpUrl": "https://app.phoenix.arize.com"
+    }
+  ],
+  "homepage": "https://phoenix.arize.com",
+  "support": "https://github.com/Arize-ai/phoenix/issues"
+}

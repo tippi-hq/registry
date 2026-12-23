@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "GitHub",
+  "description": "Work with GitHub repositories, issues, pull requests and Actions.",
+  "category": "developer-tools-and-devops",
+  "url": "https://api.githubcopilot.com/mcp/",
+  "homepage": "https://github.com",
+  "support": "https://github.com/github/github-mcp-server/issues"
+}

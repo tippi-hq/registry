@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Jotform",
+  "description": "Create, edit and analyze Jotform forms and their submissions.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.jotform.com",
+  "homepage": "https://www.jotform.com",
+  "support": "https://www.jotform.com/developers/mcp"
+}

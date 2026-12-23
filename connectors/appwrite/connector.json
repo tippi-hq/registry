@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Appwrite",
+  "description": "Manage Appwrite Cloud databases, users, functions, storage and teams.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.appwrite.io/",
+  "homepage": "https://appwrite.io",
+  "support": "https://appwrite.io/docs/tooling/ai/mcp-servers/api"
+}

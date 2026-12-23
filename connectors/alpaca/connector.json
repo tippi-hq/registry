@@ -1,0 +1,25 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Alpaca",
+  "description": "Trade stocks, options and crypto, and get market data and account details from Alpaca.",
+  "category": "finance-and-accounting",
+  "package": "pypi:alpaca-mcp-server@2.4.1",
+  "env": {
+    "ALPACA_API_KEY": "{inputs.apiKey}",
+    "ALPACA_SECRET_KEY": "{inputs.secretKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Alpaca API key ID",
+      "helpUrl": "https://app.alpaca.markets/paper/dashboard/overview"
+    },
+    {
+      "id": "secretKey",
+      "label": "Alpaca API secret key",
+      "helpUrl": "https://app.alpaca.markets/paper/dashboard/overview"
+    }
+  ],
+  "homepage": "https://alpaca.markets",
+  "support": "https://github.com/alpacahq/alpaca-mcp-server/issues"
+}

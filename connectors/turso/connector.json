@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Turso",
+  "description": "Create, branch and manage Turso Cloud databases and run SQL queries.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.turso.ai/mcp",
+  "homepage": "https://turso.tech",
+  "support": "https://docs.turso.tech/integrations/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Wise",
+  "description": "View your Wise balances, transactions, recipients and transfer history.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.wise.com/mcp",
+  "homepage": "https://wise.com",
+  "support": "https://docs.wise.com/mcp/wise-mcp"
+}

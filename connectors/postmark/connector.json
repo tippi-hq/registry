@@ -1,0 +1,31 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Postmark",
+  "description": "Send email and manage Postmark templates, bounces, suppressions, webhooks and delivery stats.",
+  "category": "collaboration-and-communication",
+  "package": "npm:@activecampaign/postmark-mcp@2.1.1",
+  "env": {
+    "POSTMARK_SERVER_TOKEN": "{inputs.serverToken}",
+    "DEFAULT_SENDER_EMAIL": "{inputs.senderEmail}",
+    "DEFAULT_MESSAGE_STREAM": "{inputs.messageStream}"
+  },
+  "inputs": [
+    {
+      "id": "serverToken",
+      "label": "Postmark server API token",
+      "helpUrl": "https://account.postmarkapp.com/servers"
+    },
+    {
+      "id": "senderEmail",
+      "label": "Default sender email (verified in Postmark)",
+      "secret": false
+    },
+    {
+      "id": "messageStream",
+      "label": "Message stream, e.g. outbound",
+      "secret": false
+    }
+  ],
+  "homepage": "https://postmarkapp.com",
+  "support": "https://github.com/activecampaign/postmark-mcp/issues"
+}

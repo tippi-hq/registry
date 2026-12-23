@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Sanity",
+  "description": "Query, create and edit Sanity content, schemas and releases.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.sanity.io",
+  "homepage": "https://www.sanity.io",
+  "support": "https://www.sanity.io/docs/ai/mcp-server"
+}

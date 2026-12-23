@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "OpenSubtitles",
+  "description": "Search and inspect subtitles for movies and TV shows on OpenSubtitles.com.",
+  "category": "entertainment-and-media",
+  "url": "https://mcp.opensubtitles.com/mcp",
+  "homepage": "https://www.opensubtitles.com",
+  "support": "https://github.com/opensubtitles/mcp.opensubtitles.com/issues"
+}

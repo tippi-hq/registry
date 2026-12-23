@@ -1,0 +1,22 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Adyen",
+  "description": "Create payment links and sessions, and manage refunds, merchants, webhooks and terminals with the Adyen APIs.",
+  "category": "finance-and-accounting",
+  "package": "npm:@adyen/mcp@0.6.0",
+  "args": [
+    "--env=TEST"
+  ],
+  "env": {
+    "ADYEN_API_KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Adyen API key",
+      "helpUrl": "https://docs.adyen.com/development-resources/api-credentials/"
+    }
+  ],
+  "homepage": "https://www.adyen.com",
+  "support": "https://github.com/Adyen/adyen-mcp/issues"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Remote",
+  "description": "Read Remote employees, contracts, payroll runs and pay schedules.",
+  "category": "hr-and-recruiting",
+  "url": "https://mcp.remote.com/mcp",
+  "homepage": "https://remote.com",
+  "support": "https://developer.remote.com/docs/introduction-to-remote-mcp"
+}

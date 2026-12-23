@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Meta Ads",
+  "description": "Create, manage and report on Meta ad campaigns across Facebook and Instagram.",
+  "category": "advertising-and-marketing",
+  "url": "https://mcp.facebook.com/ads",
+  "homepage": "https://www.facebook.com/business/ads",
+  "support": "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview"
+}

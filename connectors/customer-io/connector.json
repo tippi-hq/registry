@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Customer.io",
+  "description": "Work with Customer.io people, segments, campaigns and messaging data.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.customer.io/mcp",
+  "homepage": "https://customer.io",
+  "support": "https://docs.customer.io/ai/mcp/get-started/"
+}

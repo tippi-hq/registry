@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Jam",
+  "description": "Read Jam bug recordings, including video, console logs and network requests.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.jam.dev/mcp",
+  "homepage": "https://jam.dev",
+  "support": "https://jam.dev/mcp"
+}

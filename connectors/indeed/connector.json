@@ -1,0 +1,8 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Indeed",
+  "description": "Search Indeed job listings and company details, and read your Indeed profile.",
+  "category": "hr-and-recruiting",
+  "url": "https://mcp.indeed.com/claude/mcp",
+  "homepage": "https://www.indeed.com"
+}

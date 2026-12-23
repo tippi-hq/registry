@@ -1,0 +1,43 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Vonage",
+  "description": "Check your balance, manage numbers and applications, and send SMS, WhatsApp, RCS and voice messages with Vonage.",
+  "category": "collaboration-and-communication",
+  "package": "npm:@vonage/vonage-mcp-server-api-bindings@1.5.1",
+  "env": {
+    "VONAGE_API_KEY": "{inputs.apiKey}",
+    "VONAGE_API_SECRET": "{inputs.apiSecret}",
+    "VONAGE_APPLICATION_ID": "{inputs.applicationId}",
+    "VONAGE_PRIVATE_KEY64": "{inputs.privateKey64}",
+    "VONAGE_VIRTUAL_NUMBER": "{inputs.virtualNumber}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Vonage API key",
+      "helpUrl": "https://dashboard.nexmo.com/settings"
+    },
+    {
+      "id": "apiSecret",
+      "label": "Vonage API secret",
+      "helpUrl": "https://dashboard.nexmo.com/settings"
+    },
+    {
+      "id": "applicationId",
+      "label": "Vonage application ID",
+      "helpUrl": "https://dashboard.nexmo.com/applications",
+      "secret": false
+    },
+    {
+      "id": "privateKey64",
+      "label": "Application private key (base64-encoded)"
+    },
+    {
+      "id": "virtualNumber",
+      "label": "Vonage virtual number to send from",
+      "secret": false
+    }
+  ],
+  "homepage": "https://www.vonage.com/communications-apis/",
+  "support": "https://github.com/Vonage-Community/vonage-mcp-server-api-bindings/issues"
+}

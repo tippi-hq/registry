@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Fathom",
+  "description": "Search Fathom meetings and read their transcripts, summaries and action items.",
+  "category": "productivity-and-project-management",
+  "url": "https://api.fathom.ai/mcp",
+  "homepage": "https://www.fathom.ai",
+  "support": "https://developers.fathom.ai/mcp-docs"
+}

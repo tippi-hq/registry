@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "ClickUp",
+  "description": "Search, create and update ClickUp tasks, docs and comments.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.clickup.com/mcp",
+  "homepage": "https://clickup.com",
+  "support": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+}

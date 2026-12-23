@@ -1,0 +1,37 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Neo4j",
+  "description": "Read the schema of a Neo4j graph database and run Cypher queries against it.",
+  "category": "developer-tools-and-devops",
+  "package": "pypi:neo4j-mcp-server@2.2.0",
+  "env": {
+    "NEO4J_MCP_URI": "{inputs.uri}",
+    "NEO4J_MCP_USERNAME": "{inputs.username}",
+    "NEO4J_MCP_PASSWORD": "{inputs.password}",
+    "NEO4J_MCP_DATABASE": "{inputs.database}"
+  },
+  "inputs": [
+    {
+      "id": "uri",
+      "label": "Connection URI, e.g. neo4j+s://xxxx.databases.neo4j.io",
+      "helpUrl": "https://neo4j.com/docs/mcp/current/",
+      "secret": false
+    },
+    {
+      "id": "username",
+      "label": "Database username",
+      "secret": false
+    },
+    {
+      "id": "password",
+      "label": "Database password"
+    },
+    {
+      "id": "database",
+      "label": "Database name, e.g. neo4j",
+      "secret": false
+    }
+  ],
+  "homepage": "https://neo4j.com",
+  "support": "https://github.com/neo4j/mcp/issues"
+}

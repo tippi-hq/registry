@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "HeyGen",
+  "description": "Create AI avatar videos with your HeyGen account.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.heygen.com/mcp/v1/",
+  "homepage": "https://www.heygen.com",
+  "support": "https://developers.heygen.com/docs/mcp/overview"
+}

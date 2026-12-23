@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Mural",
+  "description": "Read and add content on Mural boards.",
+  "category": "collaboration-and-communication",
+  "url": "https://mcp-canvas.mural.co/mcp",
+  "homepage": "https://www.mural.co",
+  "support": "https://www.mural.co/mcp"
+}

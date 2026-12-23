@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "CookieYes",
+  "description": "Manage cookie banners, run cookie scans and review consent settings for your websites.",
+  "category": "marketing-and-social-media",
+  "url": "https://app.cookieyes.com/mcp",
+  "homepage": "https://www.cookieyes.com",
+  "support": "https://www.cookieyes.com/documentation/mcp-server/"
+}

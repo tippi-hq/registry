@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "fal",
+  "description": "Generate images, video, audio and 3D with generative models on fal.",
+  "category": "ai-and-machine-learning",
+  "url": "https://mcp.fal.ai/mcp-relay",
+  "homepage": "https://fal.ai",
+  "support": "https://fal.ai/docs/documentation/setting-up/mcp"
+}

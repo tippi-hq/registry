@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Webflow",
+  "description": "Manage Webflow sites, pages, CMS collections and items, and publish changes.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.webflow.com/mcp",
+  "homepage": "https://webflow.com",
+  "support": "https://developers.webflow.com/mcp/reference/overview"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Braintrust",
+  "description": "Search and analyze Braintrust logs, experiments and datasets, and look up the Braintrust docs.",
+  "category": "ai-and-machine-learning",
+  "url": "https://api.braintrust.dev/mcp",
+  "homepage": "https://www.braintrust.dev",
+  "support": "https://www.braintrust.dev/docs/integrations/developer-tools/mcp"
+}

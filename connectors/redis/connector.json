@@ -1,0 +1,20 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Redis",
+  "description": "Read, write and search data in a Redis database using natural language.",
+  "category": "developer-tools-and-devops",
+  "package": "pypi:redis-mcp-server@0.5.1",
+  "args": [
+    "--url",
+    "{inputs.redisUrl}"
+  ],
+  "inputs": [
+    {
+      "id": "redisUrl",
+      "label": "Redis connection URL (redis:// or rediss://)",
+      "helpUrl": "https://redis.io/docs/latest/operate/rc/databases/connect/"
+    }
+  ],
+  "homepage": "https://redis.io",
+  "support": "https://github.com/redis/mcp-redis/issues"
+}

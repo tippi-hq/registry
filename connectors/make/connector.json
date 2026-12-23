@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Make",
+  "description": "Build, run and debug Make automation scenarios.",
+  "category": "workflow-automation",
+  "url": "https://mcp.make.com/v2",
+  "homepage": "https://www.make.com",
+  "support": "https://developers.make.com/mcp-server"
+}

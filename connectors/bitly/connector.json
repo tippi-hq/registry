@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Bitly",
+  "description": "Shorten links, create QR codes and see click performance in your Bitly account.",
+  "category": "marketing-and-social-media",
+  "url": "https://api-ssl.bitly.com/v4/mcp",
+  "homepage": "https://bitly.com",
+  "support": "https://dev.bitly.com/bitly-mcp/"
+}

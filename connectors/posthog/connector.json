@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "PostHog",
+  "description": "Query product analytics, manage feature flags and experiments, and investigate errors in PostHog.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.posthog.com/mcp",
+  "homepage": "https://posthog.com",
+  "support": "https://posthog.com/docs/model-context-protocol"
+}

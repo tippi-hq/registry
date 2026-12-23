@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Daloopa",
+  "description": "Pull company fundamentals and KPIs from Daloopa, each linked to its source filing.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.daloopa.com/server/mcp",
+  "homepage": "https://daloopa.com",
+  "support": "https://docs.daloopa.com/docs/daloopa-mcp"
+}

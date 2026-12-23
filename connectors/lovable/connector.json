@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Lovable",
+  "description": "Create and manage Lovable app projects from your AI assistant.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.lovable.dev",
+  "homepage": "https://lovable.dev",
+  "support": "https://docs.lovable.dev/integrations/lovable-mcp-server"
+}

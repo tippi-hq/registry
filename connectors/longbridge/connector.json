@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Longbridge",
+  "description": "Get US and Hong Kong market quotes, fundamentals and your Longbridge positions and orders.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.longbridge.com",
+  "homepage": "https://longbridge.com",
+  "support": "https://open.longbridge.com/docs/mcp"
+}

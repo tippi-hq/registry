@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "PlanetScale",
+  "description": "Manage PlanetScale databases and branches, run queries and review query insights.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.pscale.dev/mcp/planetscale",
+  "homepage": "https://planetscale.com",
+  "support": "https://planetscale.com/docs/connect/mcp"
+}

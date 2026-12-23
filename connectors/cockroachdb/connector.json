@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "CockroachDB",
+  "description": "Query and manage databases in your CockroachDB Cloud clusters.",
+  "category": "developer-tools-and-devops",
+  "url": "https://cockroachlabs.cloud/mcp",
+  "homepage": "https://www.cockroachlabs.com",
+  "support": "https://docs.cockroachlabs.com/docs/cockroachcloud/connect-to-the-cockroachdb-cloud-mcp-server"
+}

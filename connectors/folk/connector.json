@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "folk",
+  "description": "Search, create and update people, companies and deals in your folk CRM.",
+  "category": "crm",
+  "url": "https://mcp.folk.app/mcp",
+  "homepage": "https://www.folk.app",
+  "support": "https://help.folk.app/en/articles/16760382-mcp-connect-folk-to-other-mcps"
+}

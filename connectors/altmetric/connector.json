@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Altmetric",
+  "description": "Track the online attention research gets across news, policy documents, social media and more.",
+  "category": "data-and-analytics",
+  "url": "https://mcp.altmetric.com/mcp",
+  "homepage": "https://www.altmetric.com",
+  "support": "https://github.com/altmetric/altmetric-mcp/issues"
+}

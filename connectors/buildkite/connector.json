@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Buildkite",
+  "description": "Inspect Buildkite pipelines, builds, jobs, logs and test results.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.buildkite.com/mcp",
+  "homepage": "https://buildkite.com",
+  "support": "https://buildkite.com/docs/apis/mcp-server"
+}

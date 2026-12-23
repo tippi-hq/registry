@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "trivago",
+  "description": "Search hotels and compare accommodation prices across booking sites.",
+  "category": "scheduling-and-booking",
+  "url": "https://mcp.trivago.com/mcp",
+  "homepage": "https://www.trivago.com",
+  "support": "https://mcp.trivago.com/docs"
+}

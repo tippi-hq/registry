@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Hootsuite Nest",
+  "description": "Triage Hootsuite inbox messages, assign conversations and resolve customer care issues.",
+  "category": "social-media",
+  "url": "https://mcp.hootsuite.com/nest",
+  "homepage": "https://www.hootsuite.com",
+  "support": "https://www.hootsuite.com/integrations/mcp"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "SingleStore",
+  "description": "Run SQL and manage workspaces, notebooks and jobs in SingleStore.",
+  "category": "data-and-analytics",
+  "package": "pypi:singlestore-mcp-server@0.4.19",
+  "args": [
+    "start"
+  ],
+  "env": {
+    "MCP_API_KEY": "{inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "SingleStore API key",
+      "helpUrl": "https://docs.singlestore.com/cloud/reference/management-api/"
+    }
+  ],
+  "homepage": "https://www.singlestore.com",
+  "support": "https://github.com/singlestore-labs/mcp-server-singlestore/issues"
+}

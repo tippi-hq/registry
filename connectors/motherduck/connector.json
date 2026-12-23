@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "MotherDuck",
+  "description": "Query and explore your MotherDuck databases with DuckDB SQL.",
+  "category": "data-and-analytics",
+  "url": "https://api.motherduck.com/mcp",
+  "homepage": "https://motherduck.com",
+  "support": "https://motherduck.com/docs/sql-reference/mcp/"
+}

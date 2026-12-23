@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Postman",
+  "description": "Manage Postman workspaces, collections, environments, specs and mock servers.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.postman.com/minimal",
+  "homepage": "https://www.postman.com",
+  "support": "https://learning.postman.com/docs/developer/postman-api/postman-mcp-server/overview/"
+}

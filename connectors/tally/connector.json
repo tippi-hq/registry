@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Tally",
+  "description": "Build, list and manage Tally forms and their submissions.",
+  "category": "productivity-and-project-management",
+  "url": "https://api.tally.so/mcp",
+  "homepage": "https://tally.so",
+  "support": "https://developers.tally.so/api-reference/mcp"
+}

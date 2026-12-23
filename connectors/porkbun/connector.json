@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Porkbun",
+  "description": "Search, register and manage Porkbun domains, DNS records and SSL certificates.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.porkbun.com/mcp",
+  "homepage": "https://porkbun.com",
+  "support": "https://porkbun.com/mcp"
+}

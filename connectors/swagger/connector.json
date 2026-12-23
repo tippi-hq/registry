@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Swagger",
+  "description": "Create, read and update API definitions and API portals in Swagger.",
+  "category": "developer-tools-and-devops",
+  "url": "https://swagger.mcp.smartbear.com/mcp",
+  "homepage": "https://swagger.io",
+  "support": "https://developer.smartbear.com/smartbear-mcp/docs/remote-mcp-servers"
+}

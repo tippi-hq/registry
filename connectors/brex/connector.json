@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Brex",
+  "description": "Review Brex card transactions, expenses, budgets and team spend.",
+  "category": "finance-and-accounting",
+  "url": "https://api.brex.com/mcp",
+  "homepage": "https://www.brex.com",
+  "support": "https://developer.brex.com/docs/mcp"
+}

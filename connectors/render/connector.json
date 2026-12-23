@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Render",
+  "description": "Create and manage Render services and databases, and read deploys, logs and metrics.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.render.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Render API key",
+      "helpUrl": "https://dashboard.render.com/u/settings?add-api-key"
+    }
+  ],
+  "homepage": "https://render.com",
+  "support": "https://render.com/docs/mcp-server"
+}

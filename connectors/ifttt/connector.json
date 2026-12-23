@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "IFTTT",
+  "description": "Build IFTTT Applets and run actions and queries across your connected services.",
+  "category": "workflow-automation",
+  "url": "https://ifttt.com/mcp",
+  "homepage": "https://ifttt.com",
+  "support": "https://ifttt.com/mcp"
+}

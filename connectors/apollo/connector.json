@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Apollo.io",
+  "description": "Search and enrich people and companies and manage contacts in Apollo.",
+  "category": "sales-and-customer-support",
+  "url": "https://mcp.apollo.io/mcp",
+  "homepage": "https://www.apollo.io",
+  "support": "https://docs.apollo.io/docs/apollo-mcp"
+}

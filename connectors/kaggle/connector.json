@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Kaggle",
+  "description": "Work with Kaggle competitions, datasets, notebooks, models and benchmarks.",
+  "category": "ai-and-machine-learning",
+  "url": "https://www.kaggle.com/mcp",
+  "homepage": "https://www.kaggle.com",
+  "support": "https://www.kaggle.com/docs/mcp"
+}

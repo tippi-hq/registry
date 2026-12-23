@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Airtable",
+  "description": "Read, create and update records, tables and bases in Airtable.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.airtable.com/mcp",
+  "homepage": "https://www.airtable.com",
+  "support": "https://support.airtable.com/docs/using-the-airtable-mcp-server"
+}

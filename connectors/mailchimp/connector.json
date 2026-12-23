@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Mailchimp",
+  "description": "Work with Mailchimp audiences, campaigns and reports.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.mailchimp.com/mcp",
+  "homepage": "https://mailchimp.com",
+  "support": "https://mailchimp.com/developer/mcp/"
+}

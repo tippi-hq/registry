@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Dynadot",
+  "description": "Search, register and renew domains and manage DNS in your Dynadot account.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.dynadot.com/mcp",
+  "homepage": "https://www.dynadot.com",
+  "support": "https://www.dynadot.com/domain/mcp"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "SonarQube Cloud",
+  "description": "Review SonarQube Cloud issues, quality gates, metrics and security hotspots for your projects.",
+  "category": "developer-tools-and-devops",
+  "url": "https://api.sonarcloud.io/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.token}"
+  },
+  "inputs": [
+    {
+      "id": "token",
+      "label": "SonarQube Cloud user token",
+      "helpUrl": "https://sonarcloud.io/account/security"
+    }
+  ],
+  "homepage": "https://www.sonarsource.com/products/sonarqube/cloud/",
+  "support": "https://docs.sonarsource.com/sonarqube-mcp-server/setup/sonarqube-cloud-hosted"
+}

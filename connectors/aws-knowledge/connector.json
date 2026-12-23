@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "AWS Knowledge",
+  "description": "Search and read AWS documentation, API references, blog posts and regional availability.",
+  "category": "developer-tools-and-devops",
+  "url": "https://knowledge-mcp.global.api.aws",
+  "homepage": "https://aws.amazon.com",
+  "support": "https://awslabs.github.io/mcp/servers/aws-knowledge-mcp-server"
+}

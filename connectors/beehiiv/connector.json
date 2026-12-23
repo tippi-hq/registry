@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "beehiiv",
+  "description": "Manage beehiiv newsletters, posts, podcasts, subscribers and analytics.",
+  "category": "marketing-and-social-media",
+  "url": "https://mcp.beehiiv.com/mcp",
+  "homepage": "https://www.beehiiv.com",
+  "support": "https://www.beehiiv.com/mcp"
+}

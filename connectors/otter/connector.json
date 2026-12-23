@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Otter.ai",
+  "description": "Search Otter meetings and read their transcripts, summaries and action items.",
+  "category": "productivity-and-project-management",
+  "url": "https://mcp.otter.ai/mcp",
+  "homepage": "https://otter.ai",
+  "support": "https://otter.ai/integration/claude"
+}

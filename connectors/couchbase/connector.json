@@ -1,0 +1,31 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Couchbase",
+  "description": "Query documents, explore schemas and check cluster health in Couchbase.",
+  "category": "developer-tools-and-devops",
+  "package": "pypi:couchbase-mcp-server@1.1.1",
+  "env": {
+    "CB_CONNECTION_STRING": "{inputs.connectionString}",
+    "CB_USERNAME": "{inputs.username}",
+    "CB_PASSWORD": "{inputs.password}"
+  },
+  "inputs": [
+    {
+      "id": "connectionString",
+      "label": "Connection string, e.g. couchbases://…",
+      "helpUrl": "https://docs.couchbase.com/mcp-server/get-started/overview.html",
+      "secret": false
+    },
+    {
+      "id": "username",
+      "label": "Database username",
+      "secret": false
+    },
+    {
+      "id": "password",
+      "label": "Database password"
+    }
+  ],
+  "homepage": "https://www.couchbase.com",
+  "support": "https://github.com/couchbase/mcp-server-couchbase/issues"
+}

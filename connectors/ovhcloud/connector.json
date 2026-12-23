@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "OVHcloud",
+  "description": "Manage your OVHcloud infrastructure, services and account.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.eu.ovhcloud.com/mcp",
+  "homepage": "https://www.ovhcloud.com",
+  "support": "https://www.ovhcloud.com/en/public-cloud/mcp-server/"
+}

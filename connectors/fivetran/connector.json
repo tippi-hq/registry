@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Fivetran",
+  "description": "Check Fivetran connection status and sync history, and manage connections and destinations.",
+  "category": "data-and-analytics",
+  "url": "https://api.fivetran.com/mcp",
+  "homepage": "https://www.fivetran.com",
+  "support": "https://fivetran.com/docs/mcp-server"
+}

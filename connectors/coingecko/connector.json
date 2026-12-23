@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "CoinGecko",
+  "description": "Get crypto prices, market data, trending coins and NFT data from CoinGecko.",
+  "category": "finance-and-accounting",
+  "url": "https://mcp.api.coingecko.com/mcp",
+  "homepage": "https://www.coingecko.com",
+  "support": "https://docs.coingecko.com/docs/mcp-server"
+}

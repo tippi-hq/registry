@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Opik",
+  "description": "Read and analyze Opik traces, prompts, datasets and experiments for your LLM apps.",
+  "category": "ai-and-machine-learning",
+  "url": "https://www.comet.com/opik/api/v1/mcp",
+  "homepage": "https://www.comet.com/site/products/opik/",
+  "support": "https://www.comet.com/docs/opik/mcp-server"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Ahrefs",
+  "description": "Research backlinks, keywords, rankings and competitors with Ahrefs SEO data.",
+  "category": "marketing-and-social-media",
+  "url": "https://api.ahrefs.com/mcp/mcp",
+  "homepage": "https://ahrefs.com",
+  "support": "https://docs.ahrefs.com/mcp/docs/introduction"
+}

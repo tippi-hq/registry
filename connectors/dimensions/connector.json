@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Dimensions",
+  "description": "Search and analyze publications, grants, patents, clinical trials and researchers in Dimensions.",
+  "category": "data-and-analytics",
+  "url": "https://app.dimensions.ai/mcp",
+  "headers": {
+    "Authorization": "Bearer {inputs.apiKey}"
+  },
+  "inputs": [
+    {
+      "id": "apiKey",
+      "label": "Dimensions API key",
+      "helpUrl": "https://docs.dimensions.ai/dsl/"
+    }
+  ],
+  "homepage": "https://www.dimensions.ai",
+  "support": "https://github.com/digital-science/dimensions-analytics-mcp/issues"
+}

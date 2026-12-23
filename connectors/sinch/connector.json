@@ -1,0 +1,33 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Sinch",
+  "description": "Send messages, manage numbers, run verifications and place voice calls with Sinch APIs.",
+  "category": "collaboration-and-communication",
+  "package": "npm:@sinch/mcp@0.0.1-beta.7",
+  "env": {
+    "PROJECT_ID": "{inputs.projectId}",
+    "KEY_ID": "{inputs.keyId}",
+    "KEY_SECRET": "{inputs.keySecret}"
+  },
+  "inputs": [
+    {
+      "id": "projectId",
+      "label": "Sinch project ID",
+      "helpUrl": "https://dashboard.sinch.com/dashboard",
+      "secret": false
+    },
+    {
+      "id": "keyId",
+      "label": "Sinch access key ID",
+      "helpUrl": "https://dashboard.sinch.com/settings/access-keys",
+      "secret": false
+    },
+    {
+      "id": "keySecret",
+      "label": "Sinch access key secret",
+      "helpUrl": "https://dashboard.sinch.com/settings/access-keys"
+    }
+  ],
+  "homepage": "https://sinch.com",
+  "support": "https://github.com/sinch/sinch-mcp-server/issues"
+}

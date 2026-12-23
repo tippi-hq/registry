@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "ElevenLabs",
+  "description": "Generate speech, music and sound effects, and manage ElevenLabs voice agents.",
+  "category": "ai-and-machine-learning",
+  "url": "https://api.elevenlabs.io/v1/mcp",
+  "homepage": "https://elevenlabs.io",
+  "support": "https://elevenlabs.io/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "RocketReach",
+  "description": "Find verified work emails and phone numbers for professional contacts.",
+  "category": "sales-and-customer-support",
+  "url": "https://mcp.rocketreach.co/mcp",
+  "homepage": "https://rocketreach.co",
+  "support": "https://docs.rocketreach.co/reference/mcp"
+}

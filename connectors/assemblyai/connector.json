@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "AssemblyAI",
+  "description": "Transcribe, summarize and analyze audio with AssemblyAI speech-to-text.",
+  "category": "ai-and-machine-learning",
+  "url": "https://mcp.assemblyai.com/mcp",
+  "homepage": "https://www.assemblyai.com",
+  "support": "https://www.assemblyai.com/docs/mcp-server"
+}

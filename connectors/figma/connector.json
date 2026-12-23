@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Figma",
+  "description": "Read Figma designs, components and variables to turn designs into code.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.figma.com/mcp",
+  "homepage": "https://www.figma.com",
+  "support": "https://developers.figma.com/docs/figma-mcp-server/"
+}

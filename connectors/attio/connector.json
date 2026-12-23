@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Attio",
+  "description": "Search, create and update Attio records, lists, notes and tasks.",
+  "category": "crm",
+  "url": "https://mcp.attio.com/mcp",
+  "homepage": "https://attio.com",
+  "support": "https://docs.attio.com/mcp/overview"
+}

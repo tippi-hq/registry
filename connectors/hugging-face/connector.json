@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Hugging Face",
+  "description": "Search Hugging Face models, datasets, Spaces and papers, and run Gradio apps.",
+  "category": "ai-and-machine-learning",
+  "url": "https://huggingface.co/mcp",
+  "homepage": "https://huggingface.co",
+  "support": "https://huggingface.co/docs/hub/hf-mcp-server"
+}

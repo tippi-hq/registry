@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Printify",
+  "description": "Manage the products, orders and shops in your Printify store.",
+  "category": "e-commerce",
+  "url": "https://mcp.printify.com/mcp",
+  "homepage": "https://printify.com",
+  "support": "https://printify.com/mcp/"
+}

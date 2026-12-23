@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Excalidraw",
+  "description": "Draw hand-drawn style diagrams and sketches with Excalidraw.",
+  "category": "design-and-creative-tools",
+  "url": "https://mcp.excalidraw.com/mcp",
+  "homepage": "https://excalidraw.com",
+  "support": "https://github.com/excalidraw/excalidraw-mcp/issues"
+}

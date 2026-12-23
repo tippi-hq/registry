@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Miro",
+  "description": "Read and create content on Miro boards, such as diagrams, docs and tables.",
+  "category": "collaboration-and-communication",
+  "url": "https://mcp.miro.com/",
+  "homepage": "https://miro.com",
+  "support": "https://developers.miro.com/docs/miro-mcp"
+}

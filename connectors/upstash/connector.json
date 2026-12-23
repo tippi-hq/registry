@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Upstash",
+  "description": "Manage and debug Upstash Redis, QStash, Workflow, Vector and Search resources.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.upstash.com/mcp",
+  "homepage": "https://upstash.com",
+  "support": "https://upstash.com/docs/agent-resources/mcp"
+}

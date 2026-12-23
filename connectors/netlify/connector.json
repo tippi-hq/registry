@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Netlify",
+  "description": "Create, deploy and manage Netlify sites, projects and environment variables.",
+  "category": "developer-tools-and-devops",
+  "url": "https://netlify-mcp.netlify.app/mcp",
+  "homepage": "https://www.netlify.com",
+  "support": "https://docs.netlify.com/build/build-with-ai/netlify-mcp-server/"
+}

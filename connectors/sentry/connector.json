@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Sentry",
+  "description": "Look up Sentry issues, errors and traces for your projects.",
+  "category": "developer-tools-and-devops",
+  "url": "https://mcp.sentry.dev/mcp",
+  "homepage": "https://sentry.io",
+  "support": "https://github.com/getsentry/sentry-mcp/issues"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Workable",
+  "description": "Search jobs and candidates, move candidates through stages and manage offers in Workable.",
+  "category": "hr-and-recruiting",
+  "url": "https://mcp.workable.com/mcp",
+  "homepage": "https://www.workable.com",
+  "support": "https://help.workable.com/hc/en-us/articles/39415735712407-Using-the-Workable-MCP-server-to-connect-to-AI-assistant"
+}

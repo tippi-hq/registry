@@ -1,0 +1,9 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Chili Piper",
+  "description": "Manage Chili Piper scheduling links, meetings, routing rules and teams.",
+  "category": "scheduling-and-booking",
+  "url": "https://fire.chilipiper.com/api/fire-edge/v1/org/mcp",
+  "homepage": "https://www.chilipiper.com",
+  "support": "https://www.chilipiper.com/platform/mcp"
+}
