@@ -1,7 +1,7 @@
 # Everything needs a maintainer review; tippi.json and the tooling especially.
-*                          @naveensky
-/connectors/*/tippi.json   @naveensky
-/schema/                   @naveensky
-/src/                      @naveensky
-/scripts/                  @naveensky
-/.github/                  @naveensky
+*                          @tippi-hq/registry-maintainers
+/connectors/*/tippi.json   @tippi-hq/registry-maintainers
+/schema/                   @tippi-hq/registry-maintainers
+/src/                      @tippi-hq/registry-maintainers
+/scripts/                  @tippi-hq/registry-maintainers
+/.github/                  @tippi-hq/registry-maintainers
