@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Zoho Sign",
+  "description": "Send documents for signature and track them in Zoho Sign.",
+  "category": "document-and-file-management",
+  "urlTemplate": "https://sign.zohomcp.{inputs.dataCentre}/mcp/message",
+  "inputs": [
+    {
+      "id": "dataCentre",
+      "label": "Data centre of your Zoho account",
+      "helpUrl": "https://www.zoho.com/know-your-datacenter.html",
+      "options": [
+        {
+          "value": "com",
+          "label": "United States"
+        },
+        {
+          "value": "eu",
+          "label": "Europe"
+        },
+        {
+          "value": "uk",
+          "label": "United Kingdom"
+        },
+        {
+          "value": "in",
+          "label": "India"
+        },
+        {
+          "value": "com.au",
+          "label": "Australia"
+        },
+        {
+          "value": "ca",
+          "label": "Canada"
+        },
+        {
+          "value": "jp",
+          "label": "Japan"
+        },
+        {
+          "value": "sg",
+          "label": "Singapore"
+        },
+        {
+          "value": "sa",
+          "label": "Saudi Arabia"
+        }
+      ]
+    }
+  ],
+  "homepage": "https://www.zoho.com/sign/",
+  "support": "https://help.zoho.com/portal/en/kb/zoho-sign"
+}

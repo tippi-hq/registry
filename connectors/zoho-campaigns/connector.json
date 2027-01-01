@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.tippi.dev/registry/schemas/connector/v1.json",
+  "name": "Zoho Campaigns",
+  "description": "Work with email campaigns, mailing lists and contacts in Zoho Campaigns.",
+  "category": "marketing-and-social-media",
+  "urlTemplate": "https://campaigns.zohomcp.{inputs.dataCentre}/mcp/message",
+  "inputs": [
+    {
+      "id": "dataCentre",
+      "label": "Data centre of your Zoho account",
+      "helpUrl": "https://www.zoho.com/know-your-datacenter.html",
+      "options": [
+        {
+          "value": "com",
+          "label": "United States"
+        },
+        {
+          "value": "eu",
+          "label": "Europe"
+        },
+        {
+          "value": "uk",
+          "label": "United Kingdom"
+        },
+        {
+          "value": "in",
+          "label": "India"
+        },
+        {
+          "value": "com.au",
+          "label": "Australia"
+        },
+        {
+          "value": "ca",
+          "label": "Canada"
+        },
+        {
+          "value": "jp",
+          "label": "Japan"
+        },
+        {
+          "value": "sa",
+          "label": "Saudi Arabia"
+        },
+        {
+          "value": "com.cn",
+          "label": "China"
+        }
+      ]
+    }
+  ],
+  "homepage": "https://www.zoho.com/campaigns/",
+  "support": "https://help.zoho.com/portal/en/kb/campaigns"
+}
