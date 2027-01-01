@@ -208,8 +208,9 @@ export function checkConnector(value: unknown): string[] {
     if (problems.length === 0) {
       // The same rules as url, on what the app will really open.
       for (const url of hostedUrls(c)) {
-        if (getValidators().url(url) && URL.canParse(url)) problems.push(...findUrlCredentials(url, "urlTemplate"));
-        else problems.push(`urlTemplate gives an invalid address: ${url.slice(0, 200)}`);
+        if (getValidators().url(url) && URL.canParse(url)) {
+          problems.push(...findUrlCredentials(url, "urlTemplate"), ...findSecrets(url, "urlTemplate", { generic: false }));
+        } else problems.push(`urlTemplate gives an invalid address: ${url.slice(0, 200)}`);
       }
     }
   }

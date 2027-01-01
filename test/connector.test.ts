@@ -131,6 +131,11 @@ describe("connector.json", () => {
     expectProblem({ ...REGIONAL, urlTemplate: "http://mcp.example.{inputs.region}" }, /urlTemplate must be an https/);
     expectProblem({ ...REGIONAL, urlTemplate: "https://mcp.example.com:{inputs.region}/mcp" }, /invalid address/);
     expectProblem({ ...REGIONAL, urlTemplate: `${REGIONAL.urlTemplate}?api_key=abc` }, /credentials in the query string/);
+    const split = [{ value: "a".repeat(36), label: "A" }, { value: "b", label: "B" }];
+    expectProblem(
+      { ...REGIONAL, urlTemplate: "https://mcp.example.com/ghp_{inputs.region}", inputs: [{ ...region, options: split }] },
+      /urlTemplate looks like it contains a GitHub token/,
+    );
     // A browser reads a backslash after https:// as a slash, so what follows would become a user name or the host.
     for (const start of ["https://\\/good.com@evil", "https://\\/user:pass@evil", "https://\\/evil"]) {
       expectProblem({ ...REGIONAL, urlTemplate: `${start}.{inputs.region}/mcp` }, /invalid address/);
