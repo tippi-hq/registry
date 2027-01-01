@@ -3,7 +3,7 @@ import { describe, it } from "node:test";
 import schema from "../schema/connector.v1.json" with { type: "json" };
 import { CATEGORIES } from "../src/categories.ts";
 import { checkConnector } from "../src/validate.ts";
-import { HOSTED, LOCAL } from "./helpers.ts";
+import { HOSTED, LOCAL, REGIONAL } from "./helpers.ts";
 
 function expectProblem(value: object, pattern: RegExp) {
   const problems = checkConnector(value);
@@ -107,6 +107,59 @@ describe("connector.json", () => {
   it("rejects placeholders outside headers, env and args", () => {
     expectProblem({ ...HOSTED, url: "https://{inputs.sub}.example.com/mcp" }, /url/);
     expectProblem({ ...HOSTED, name: "{inputs.apiKey}" }, /name can't use \{inputs/);
+  });
+
+  it("accepts an address that depends on a choice", () => {
+    assert.deepEqual(checkConnector(REGIONAL), []);
+    const [region] = REGIONAL.inputs;
+    const token = { id: "token", label: "Token" };
+    assert.deepEqual(
+      checkConnector({ ...REGIONAL, inputs: [region, token], headers: { Authorization: "Bearer {inputs.token}" } }),
+      [],
+    );
+  });
+
+  it("puts only listed choices in an address", () => {
+    const [region] = REGIONAL.inputs;
+    const { options: _options, ...typed } = region!;
+    expectProblem({ ...REGIONAL, inputs: [typed] }, /has no options to choose from/);
+    expectProblem({ ...REGIONAL, inputs: undefined }, /no input has id "region"/);
+    expectProblem({ ...HOSTED, urlTemplate: REGIONAL.urlTemplate, inputs: REGIONAL.inputs }, /either url or urlTemplate/);
+    expectProblem({ ...REGIONAL, package: LOCAL.package }, /not both/);
+    expectProblem({ ...REGIONAL, env: { A: "b" } }, /env is for local servers only/);
+    expectProblem({ ...REGIONAL, inputs: undefined, urlTemplate: HOSTED.url }, /use url/);
+    expectProblem({ ...REGIONAL, urlTemplate: "http://mcp.example.{inputs.region}" }, /urlTemplate must be an https/);
+    expectProblem({ ...REGIONAL, urlTemplate: "https://mcp.example.com:{inputs.region}/mcp" }, /invalid address/);
+    expectProblem({ ...REGIONAL, urlTemplate: `${REGIONAL.urlTemplate}?api_key=abc` }, /credentials in the query string/);
+    // A browser reads a backslash after https:// as a slash, so what follows would become a user name or the host.
+    for (const start of ["https://\\/good.com@evil", "https://\\/user:pass@evil", "https://\\/evil"]) {
+      expectProblem({ ...REGIONAL, urlTemplate: `${start}.{inputs.region}/mcp` }, /invalid address/);
+    }
+    expectProblem({ ...REGIONAL, urlTemplate: `https://mcp.example.com/${"{inputs.region}".repeat(130)}`,
+      inputs: [{ ...region, options: [{ value: "a".repeat(20), label: "A" }, { value: "b", label: "B" }] }] }, /invalid address/);
+  });
+
+  it("keeps choices out of headers, where older apps would ask for them as text", () => {
+    expectProblem({ ...REGIONAL, headers: { "X-Region": "{inputs.region}" } }, /a choice goes only in urlTemplate/);
+  });
+
+  it("checks the options", () => {
+    const [region] = REGIONAL.inputs;
+    const three = ["a", "b", "c"].map((id) => ({ ...region, id }));
+    expectProblem(
+      { ...REGIONAL, urlTemplate: "https://{inputs.a}.{inputs.b}.{inputs.c}/mcp", inputs: three },
+      /at most two inputs/,
+    );
+    const eleven = Array.from({ length: 11 }, (_, i) => ({ value: `r${i}`, label: `Region ${i}` }));
+    const two = ["a", "b"].map((id) => ({ ...region, id, options: eleven }));
+    expectProblem({ ...REGIONAL, urlTemplate: "https://{inputs.a}.example.com/{inputs.b}", inputs: two }, /121 addresses; at most 100/);
+    const withOptions = (options: object[], more = {}) => ({ ...REGIONAL, inputs: [{ ...region, ...more, options }] });
+    const us = { value: "com", label: "United States" };
+    expectProblem(withOptions([us]), /fewer than 2/);
+    expectProblem(withOptions([us, { value: "com", label: "India" }]), /two options with the value "com"/);
+    expectProblem(withOptions([us, { value: "in", label: "United States" }]), /two options with the label/);
+    expectProblem(withOptions([us, { value: "evil.example/x", label: "Other" }]), /options\.1\.value/);
+    expectProblem(withOptions(region!.options, { secret: true }), /can't be secret/);
   });
 
   it("doesn't mistake URL paths for secrets", () => {
