@@ -15,6 +15,8 @@ const addFormats: FormatsPlugin =
 export const ID_PATTERN = /^[a-z0-9](?:[a-z0-9]|-(?!-)){0,38}[a-z0-9]$/;
 const ALLOWED_FILES = new Set(["connector.json", "tippi.json", "logo.svg", "logo.png"]);
 const PLACEHOLDER = /\{inputs\.([^}]*)\}/g;
+/** Every address a urlTemplate can give is checked, so there can't be many. */
+const MAX_ADDRESSES = 100;
 
 export interface Issue {
   /** Path relative to the repo root. */
@@ -34,13 +36,17 @@ export interface LoadResult {
   issues: Issue[];
 }
 
-let validators: { connector: ValidateFunction; tippi: ValidateFunction } | undefined;
+let validators: { connector: ValidateFunction; tippi: ValidateFunction; url: ValidateFunction } | undefined;
 
 function getValidators() {
   if (!validators) {
     const ajv = new Ajv2020({ allErrors: true, strict: true, strictRequired: false });
     addFormats(ajv);
-    validators = { connector: ajv.compile(connectorSchema), tippi: ajv.compile(tippiSchema) };
+    validators = {
+      connector: ajv.compile(connectorSchema),
+      tippi: ajv.compile(tippiSchema),
+      url: ajv.compile({ $ref: `${connectorSchema.$id}#/$defs/httpsUrl` }),
+    };
   }
   return validators;
 }
@@ -151,8 +157,20 @@ export function checkConnector(value: unknown): string[] {
   const dupes = inputIds.filter((id, i) => inputIds.indexOf(id) !== i);
   for (const id of new Set(dupes)) problems.push(`inputs: id "${id}" is used more than once`);
 
+  for (const input of c.inputs ?? []) {
+    if (!input.options) continue;
+    if (input.secret) problems.push(`inputs: "${input.id}" has options, so it can't be secret`);
+    for (const key of ["value", "label"] as const) {
+      const all = input.options.map((o) => o[key]);
+      for (const dupe of new Set(all.filter((v, i) => all.indexOf(v) !== i))) {
+        problems.push(`inputs: "${input.id}" has two options with the ${key} "${dupe}"`);
+      }
+    }
+  }
+
   const used = new Set<string>();
   const placeholderSites: [string, string][] = [
+    ...(c.urlTemplate ? [["urlTemplate", c.urlTemplate] as [string, string]] : []),
     ...Object.entries(c.headers ?? {}).map(([k, val]): [string, string] => [`headers.${k}`, val]),
     ...Object.entries(c.env ?? {}).map(([k, val]): [string, string] => [`env.${k}`, val]),
     ...(c.args ?? []).map((val, i): [string, string] => [`args[${i}]`, val]),
@@ -167,14 +185,41 @@ export function checkConnector(value: unknown): string[] {
     if (/\{\s*inputs\b/.test(stripped)) problems.push(`${path} has a malformed placeholder; write {inputs.<id>}`);
   }
   for (const id of declared) {
-    if (!used.has(id)) problems.push(`inputs: "${id}" is never used in headers, env or args`);
+    if (!used.has(id)) problems.push(`inputs: "${id}" is never used in urlTemplate, headers, env or args`);
+  }
+
+  // Apps from before options would ask for it as text.
+  for (const [name, val] of Object.entries(c.headers ?? {})) {
+    for (const { id } of (c.inputs ?? []).filter((i) => i.options && val.includes(`{inputs.${i.id}}`))) {
+      problems.push(`headers.${name} uses {inputs.${id}}, which has options; for a hosted server, a choice goes only in urlTemplate`);
+    }
+  }
+
+  // What the user types must never decide which server gets their sign-in or key.
+  if (c.urlTemplate) {
+    const inUrl = new Set([...c.urlTemplate.matchAll(PLACEHOLDER)].map((m) => m[1]!));
+    if (inUrl.size === 0) problems.push("urlTemplate has no {inputs.<id>}; use url");
+    if (inUrl.size > 2) problems.push("urlTemplate can depend on at most two inputs");
+    const addresses = (c.inputs ?? []).reduce((n, i) => (inUrl.has(i.id) ? n * (i.options?.length ?? 1) : n), 1);
+    if (addresses > MAX_ADDRESSES) problems.push(`urlTemplate gives ${addresses} addresses; at most ${MAX_ADDRESSES} are allowed`);
+    for (const input of c.inputs ?? []) {
+      if (inUrl.has(input.id) && !input.options) problems.push(`urlTemplate uses {inputs.${input.id}}, which has no options to choose from`);
+    }
+    if (problems.length === 0) {
+      // The same rules as url, on what the app will really open.
+      for (const url of hostedUrls(c)) {
+        if (getValidators().url(url) && URL.canParse(url)) {
+          problems.push(...findUrlCredentials(url, "urlTemplate"), ...findSecrets(url, "urlTemplate", { generic: false }));
+        } else problems.push(`urlTemplate gives an invalid address: ${url.slice(0, 200)}`);
+      }
+    }
   }
 
   // Placeholders anywhere else are not substituted, so reject them.
   for (const [path, val] of stringLeaves(c)) {
-    const allowed = /^(headers\.|env\.|args\[)/.test(path);
+    const allowed = /^(urlTemplate$|headers\.|env\.|args\[)/.test(path);
     if (!allowed && /\{\s*inputs\b/.test(val)) {
-      problems.push(`${path} can't use {inputs.…} placeholders; they work only in headers, env and args`);
+      problems.push(`${path} can't use {inputs.…} placeholders; they work only in urlTemplate, headers, env and args`);
     }
   }
 
@@ -189,7 +234,19 @@ export function checkConnector(value: unknown): string[] {
     if (input.helpUrl) problems.push(...findUrlCredentials(input.helpUrl, `inputs[${i}].helpUrl`));
   }
 
-  return problems;
+  return [...new Set(problems)];
+}
+
+/** Every address a hosted connector can have: one, or one for each choice. */
+export function hostedUrls(c: ConnectorFile): string[] {
+  if (c.url) return [c.url];
+  if (!c.urlTemplate) return [];
+  let urls = [c.urlTemplate];
+  for (const { id, options } of c.inputs ?? []) {
+    if (!options || !c.urlTemplate.includes(`{inputs.${id}}`)) continue;
+    urls = urls.flatMap((url) => options.map((o) => url.replaceAll(`{inputs.${id}}`, o.value)));
+  }
+  return urls;
 }
 
 /** Names, hosted URLs and packages (ignoring version) must be unique across the registry. */
@@ -198,7 +255,7 @@ function checkDuplicates(connectors: LoadedConnector[]): Issue[] {
   const seen = new Map<string, string>();
   for (const { id, connector: c } of connectors) {
     const keys: [string, string][] = [["name", c.name.toLowerCase()]];
-    if (c.url) keys.push(["url", normaliseUrl(c.url)]);
+    for (const url of new Set(hostedUrls(c).map(normaliseUrl))) keys.push(["url", url]);
     if (c.package) keys.push(["package", c.package.replace(/@(?:sha256:)?[^@/]+$/, "")]);
     for (const [kind, key] of keys) {
       const owner = seen.get(`${kind}:${key}`);
@@ -246,7 +303,7 @@ async function readJson(file: string): Promise<{ value: unknown } | { error: str
 export function formatAjvErrors(errors: ErrorObject[], value?: unknown): string[] {
   const out: string[] = [];
   const obj = (value && typeof value === "object" ? value : {}) as Record<string, unknown>;
-  const hasUrl = "url" in obj;
+  const hasUrl = "url" in obj || "urlTemplate" in obj;
   const hasPackage = "package" in obj;
 
   for (const e of errors) {
@@ -255,7 +312,8 @@ export function formatAjvErrors(errors: ErrorObject[], value?: unknown): string[
 
     // url/package exclusivity produces several noisy errors; replace them with one.
     if (e.schemaPath.startsWith("#/oneOf")) {
-      if (hasUrl && hasPackage) out.push("give either url (hosted server) or package (local server), not both");
+      if ("url" in obj && "urlTemplate" in obj) out.push("give either url or urlTemplate, not both");
+      else if (hasUrl && hasPackage) out.push("give either url (hosted server) or package (local server), not both");
       else if (!hasUrl && !hasPackage) out.push("needs either url (hosted server) or package (local server)");
       continue;
     }
@@ -286,7 +344,7 @@ export function formatAjvErrors(errors: ErrorObject[], value?: unknown): string[
           out.push(
             "package must be npm:<name>@<exact version>, pypi:<name>@<exact version> or oci:<image>@sha256:<digest> (no ranges, tags or \"latest\")",
           );
-        } else if (e.schemaPath.includes("httpsUrl")) {
+        } else if (e.schemaPath.includes("httpsUrl") || path === "urlTemplate") {
           out.push(`${at} must be an https:// URL`);
         } else {
           out.push(`${at} ${e.message}`);

@@ -28,9 +28,10 @@ The schema is at `https://cdn.tippi.dev/registry/schemas/connector/v1.json`. Add
 | `name` | Yes | Display name, up to 60 characters |
 | `description` | Yes | One line for the list, up to 140 characters |
 | `category` | Yes | One of the categories below |
-| `url` | One of `url` or `package` | A hosted server's HTTPS address. Use the Streamable HTTP endpoint if there is one; an SSE endpoint is accepted. |
-| `package` | One of `url` or `package` | A local server, run in the project sandbox, pinned to an exact version |
-| `inputs` | No | Values the user enters when the server doesn't use standard MCP sign-in, such as an API key |
+| `url` | One of `url`, `urlTemplate` or `package` | A hosted server's HTTPS address. Use the Streamable HTTP endpoint if there is one; an SSE endpoint is accepted. |
+| `urlTemplate` | One of `url`, `urlTemplate` or `package` | Instead of `url`, when the address depends on a choice such as a data centre. See [Choices](#choices). |
+| `package` | One of `url`, `urlTemplate` or `package` | A local server, run in the project sandbox, pinned to an exact version |
+| `inputs` | No | What the user is asked before connecting: a value to enter, such as an API key, or a choice, such as a data centre |
 | `headers` | No | Hosted servers only: extra HTTP headers |
 | `args`, `env` | No | Local servers only: arguments and environment variables |
 | `homepage` | No | The tool's website (HTTPS) |
@@ -52,7 +53,37 @@ Always use an exact version. Ranges, tags and `latest` are rejected.
 
 Each input has an `id`, a `label`, and optionally a `helpUrl` (where to get the value) and `secret`. `secret` defaults to `true`, which means the value is stored in the Keychain. Set `"secret": false` only for values that aren't sensitive, such as a workspace subdomain.
 
-Use an input as `{inputs.<id>}` in `headers`, `env` or `args`, and nowhere else. Every placeholder must match an input, and every input must be used.
+Use an input as `{inputs.<id>}` in `headers`, `env` or `args`, and nowhere else. [Choices](#choices) are different: for a hosted server they go only in `urlTemplate`. Every placeholder must match an input, and every input must be used.
+
+### Choices
+
+Give an input `options` to have the user pick from a list instead of typing. Each option has a `value`, which takes the place of `{inputs.<id>}`, and a `label`, which the user sees. A choice is never secret.
+
+If the server has a different address for each choice, such as one per data centre, use `urlTemplate` instead of `url`:
+
+```json
+{
+  "name": "Acme CRM",
+  "description": "Work with contacts and deals in Acme CRM.",
+  "category": "crm",
+  "urlTemplate": "https://mcp.acme.{inputs.dataCentre}/mcp",
+  "inputs": [
+    {
+      "id": "dataCentre",
+      "label": "Data centre",
+      "helpUrl": "https://acme.example/help/data-centres",
+      "options": [
+        { "value": "com", "label": "United States" },
+        { "value": "eu", "label": "Europe" }
+      ]
+    }
+  ]
+}
+```
+
+An address can depend on at most two choices, and give at most 100 addresses in all. List only ones the server really has. Values the user types can't go in the address, because they would then decide which server gets the user's sign-in.
+
+App versions from before `urlTemplate` leave these connectors out of the list.
 
 ### Rules
 

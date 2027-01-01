@@ -35,8 +35,8 @@ A new schema version gets new paths (`v2/index.json`, `schemas/connector/v2.json
       "category": "productivity-and-project-management",
       "logo": "https://cdn.tippi.dev/registry/logos/linear.183ae773c942.svg",
       "official": true,               // from tippi.json, set by maintainers
-      "url": "https://mcp.linear.app/mcp",   // or "package" for local servers
-      // optional, as in connector.json: inputs (with "secret" always present), headers, args, env, homepage, support
+      "url": "https://mcp.linear.app/mcp",   // or "urlTemplate" if it depends on a choice, or "package" for local servers
+      // optional, as in connector.json: inputs (with "secret" always present, and "options" for a choice), headers, args, env, homepage, support
     }
   ]
 }

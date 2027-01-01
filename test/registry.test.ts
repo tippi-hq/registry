@@ -5,7 +5,7 @@ import { describe, it } from "node:test";
 import { buildRegistry } from "../src/build.ts";
 import type { RegistryIndex } from "../src/types.ts";
 import { loadRegistry } from "../src/validate.ts";
-import { folder, HOSTED, LOCAL, makeRegistry, pngHeader, SQUARE_SVG } from "./helpers.ts";
+import { folder, HOSTED, LOCAL, REGIONAL, makeRegistry, pngHeader, SQUARE_SVG } from "./helpers.ts";
 
 async function issuesFor(folders: Parameters<typeof makeRegistry>[0]) {
   const { issues } = await loadRegistry(await makeRegistry(folders));
@@ -58,10 +58,23 @@ describe("connector folders", () => {
       await issuesFor({ a1: folder(LOCAL), b1: folder({ ...LOCAL, name: "Other", package: "npm:@example/mcp@9.9.9" }) }),
       /same package/,
     );
+    assertSome(
+      await issuesFor({ a1: folder({ ...HOSTED, url: "https://mcp.example.co.in/mcp" }), b1: folder(REGIONAL) }),
+      /same url as connectors\/a1/,
+    );
   });
 });
 
 describe("build", () => {
+  it("publishes choices, without a url that older apps would use", async () => {
+    const root = await makeRegistry({ regional: folder(REGIONAL) });
+    const { connectors } = await loadRegistry(root);
+    const { connectors: [entry] } = await buildRegistry(connectors, { baseUrl: "https://cdn.example", outDir: join(root, "dist") });
+    assert.equal(entry!.urlTemplate, REGIONAL.urlTemplate);
+    assert.equal("url" in entry!, false);
+    assert.deepEqual(entry!.inputs, [{ ...REGIONAL.inputs[0], secret: false }]);
+  });
+
   it("writes the index, hashed logos and the schema", async () => {
     const root = await makeRegistry({
       zeta: folder(HOSTED, { "tippi.json": { official: true } }),

@@ -61,13 +61,15 @@ function toEntry({ id, connector: c, tippi, }: LoadedConnector, logo: string): I
     official: tippi.official === true,
   };
   if (c.url) entry.url = c.url;
+  if (c.urlTemplate) entry.urlTemplate = c.urlTemplate;
   if (c.package) entry.package = c.package;
   if (c.inputs) {
     entry.inputs = c.inputs.map((i) => ({
       id: i.id,
       label: i.label,
       ...(i.helpUrl ? { helpUrl: i.helpUrl } : {}),
-      secret: i.secret ?? true,
+      secret: i.secret ?? !i.options,
+      ...(i.options ? { options: i.options } : {}),
     }));
   }
   if (c.headers) entry.headers = c.headers;

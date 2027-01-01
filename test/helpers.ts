@@ -11,6 +11,23 @@ export const HOSTED = {
   url: "https://mcp.example.com/mcp",
 };
 
+export const REGIONAL = {
+  name: "Example Regional",
+  description: "An example server with an address per data centre.",
+  category: "crm",
+  urlTemplate: "https://mcp.example.{inputs.region}/mcp",
+  inputs: [
+    {
+      id: "region",
+      label: "Data centre",
+      options: [
+        { value: "com", label: "United States" },
+        { value: "co.in", label: "India" },
+      ],
+    },
+  ],
+};
+
 export const LOCAL = {
   name: "Example Local",
   description: "An example local server.",

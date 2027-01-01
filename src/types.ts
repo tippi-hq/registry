@@ -7,6 +7,8 @@ export interface ConnectorFile {
   description: string;
   category: CategoryId;
   url?: string;
+  /** Instead of `url`: an address with `{inputs.<id>}` where a chosen option's value goes. */
+  urlTemplate?: string;
   package?: string;
   inputs?: ConnectorInput[];
   headers?: Record<string, string>;
@@ -20,8 +22,15 @@ export interface ConnectorInput {
   id: string;
   label: string;
   helpUrl?: string;
-  /** Defaults to true. */
+  /** Defaults to true, or to false with `options`. */
   secret?: boolean;
+  /** The answers to choose from. Without it, the user types a value. */
+  options?: InputOption[];
+}
+
+export interface InputOption {
+  value: string;
+  label: string;
 }
 
 /** An input in the published index: `secret` is always present (default applied). */
@@ -30,6 +39,7 @@ export interface IndexInput {
   label: string;
   helpUrl?: string;
   secret: boolean;
+  options?: InputOption[];
 }
 
 /** connectors/<id>/tippi.json, written by maintainers only (schema/tippi.v1.json). */
@@ -47,6 +57,8 @@ export interface IndexEntry {
   logo: string;
   official: boolean;
   url?: string;
+  /** Never beside `url`: apps from before it need a `url`, so they leave the entry out. */
+  urlTemplate?: string;
   package?: string;
   inputs?: IndexInput[];
   headers?: Record<string, string>;

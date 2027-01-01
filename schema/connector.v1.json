@@ -53,6 +53,12 @@
       "description": "A hosted server's HTTPS address (Streamable HTTP preferred; SSE allowed).",
       "$ref": "#/$defs/httpsUrl"
     },
+    "urlTemplate": {
+      "description": "Instead of url, when the hosted server's address depends on a choice, such as a data centre: an HTTPS address with {inputs.<id>} where the chosen option's value goes. Only inputs with options can be used.",
+      "type": "string",
+      "maxLength": 2048,
+      "pattern": "^https://[^\\s/?#@]+([/?#][^\\s]*)?$"
+    },
     "package": {
       "description": "A local server, run in the project sandbox, pinned to an exact version: npm:<name>@<semver>, pypi:<name>@<version> or oci:<image>@sha256:<digest>.",
       "type": "string",
@@ -63,7 +69,7 @@
       ]
     },
     "inputs": {
-      "description": "Values the user enters when the server doesn't use standard MCP sign-in, such as an API key. Referenced as {inputs.<id>} in headers, env or args.",
+      "description": "What the user is asked before connecting: a value to enter, such as an API key, or a choice from options, such as a data centre. Referenced as {inputs.<id>} in headers, env or args; for a hosted server, a choice goes only in urlTemplate.",
       "type": "array",
       "minItems": 1,
       "maxItems": 10,
@@ -76,9 +82,27 @@
           "label": { "type": "string", "minLength": 1, "maxLength": 60 },
           "helpUrl": { "$ref": "#/$defs/httpsUrl" },
           "secret": {
-            "description": "Stored in the Keychain. Defaults to true.",
-            "type": "boolean",
-            "default": true
+            "description": "Stored in the Keychain. Defaults to true, or to false for an input with options, which can't be secret.",
+            "type": "boolean"
+          },
+          "options": {
+            "description": "The answers to choose from. Without it, the user types a value.",
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 50,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["value", "label"],
+              "properties": {
+                "value": {
+                  "description": "What takes the place of {inputs.<id>}.",
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9]([A-Za-z0-9._-]{0,98}[A-Za-z0-9])?$"
+                },
+                "label": { "description": "What the user sees.", "type": "string", "minLength": 1, "maxLength": 60 }
+              }
+            }
           }
         }
       }
@@ -114,11 +138,12 @@
   },
   "oneOf": [
     { "required": ["url"] },
+    { "required": ["urlTemplate"] },
     { "required": ["package"] }
   ],
   "allOf": [
     {
-      "if": { "required": ["url"] },
+      "if": { "anyOf": [{ "required": ["url"] }, { "required": ["urlTemplate"] }] },
       "then": { "properties": { "args": false, "env": false } }
     },
     {
